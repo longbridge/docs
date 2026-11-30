@@ -85,6 +85,10 @@
         "icon": "",
         "topics": [
           {
+            "slug": "bgot88",
+            "title": "Deposit via Bank Transfer - Dedicated Account Guide"
+          },
+          {
             "slug": "bgot76",
             "title": "Deposit via Wise Guide"
           },

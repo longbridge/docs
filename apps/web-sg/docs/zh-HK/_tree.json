@@ -85,6 +85,10 @@
         "icon": "",
         "topics": [
           {
+            "slug": "bgot88",
+            "title": "如何完成網銀轉帳入金？"
+          },
+          {
             "slug": "bgot76",
             "title": "如何完成 Wise 入金？"
           },
