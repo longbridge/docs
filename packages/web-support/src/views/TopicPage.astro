@@ -3,7 +3,8 @@ import BaseLayout from '../layouts/BaseLayout.astro'
 import SideTree from '../components/SideTree.astro'
 import TopicFeedback from '../components/TopicFeedback.astro'
 import Footer from '../components/Footer.astro'
-import { getContent } from '../lib/content'
+import { getContent, getImageMeta } from '../lib/content'
+import { optimizeArticleImages } from '../lib/article-images'
 import { getDict } from '../lib/i18n'
 import { locateArticle } from '../lib/nav-core'
 import { HOME_PATH, TOPIC_CAT_TOKEN, canonicalUrl, formatTitle, localePath, stripHtml, topicPath } from '../lib/site'
@@ -25,6 +26,8 @@ const loc = locateArticle(nav, slug)
 const href = localePath(locale, topicPath(topic.categorySlug, slug))
 const pagePath = topicPath(import.meta.env.DEV ? topic.categorySlug : TOPIC_CAT_TOKEN, slug)
 const plain = stripHtml(topic.content)
+// 正文图片：静态图加 !web、写宽高、首图高优先级、其余懒加载(见 lib/article-images.ts)
+const bodyHtml = optimizeArticleImages(topic.content, getImageMeta())
 const rawTitle = topic.seoTitle || topic.title
 const description = topic.seoDescription || plain.slice(0, 160) || rawTitle
 
@@ -62,7 +65,7 @@ const jsonLd = [
       <h1 class="article-title" data-pagefind-meta="title">{topic.title}</h1>
 
       <!-- data-pagefind-body:只索引正文;href 元数据带分类段，搜索结果直接跳 canonical 地址 -->
-      <div class="article-body support-topic-article" data-pagefind-body data-pagefind-meta={`href:${href}`} set:html={topic.content} />
+      <div class="article-body support-topic-article" data-pagefind-body data-pagefind-meta={`href:${href}`} set:html={bodyHtml} />
 
       <div data-article-path={href} data-article-title={topic.title} hidden />
 
