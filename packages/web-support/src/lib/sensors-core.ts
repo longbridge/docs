@@ -41,10 +41,10 @@ export function readCookieFrom(cookie: string, name: string): string | undefined
 
 /**
  * 公共属性，与官网主站 packages/sensors 同名同值，便于和主站浏览记录拼在一起：
- * 小写 platform_type、驼峰 web_deviceId(主站一级域 cookie device_id,没有就不带)。
+ * 小写 platform_type、驼峰 web_deviceId(一级域 cookie device_id,主站或 scripts/sensors.ts 写入;没有就不带)。
  */
 export function commonProperties(opts: { cookie: string; hostname: string; userAgent: string }): Record<string, string> {
-  const raw = readCookieFrom(opts.cookie, 'device_id')
+  const raw = readCookieFrom(opts.cookie, DEVICE_ID_COOKIE)
   const deviceId = raw ? stripDeviceIdDomainSuffix(raw, opts.hostname) : ''
   return {
     platform_type: 'web',
@@ -52,4 +52,50 @@ export function commonProperties(opts: { cookie: string; hostname: string; userA
     site: opts.hostname,
     ...(deviceId ? { web_deviceId: deviceId } : {}),
   }
+}
+
+/**
+ * 设备号 cookie 的名字、localStorage 键、有效期，与官网主站一致:
+ * longbridge-websites packages/constants(COOKIE_KEY.DEVICE_ID / STORAGE_KEY.DEVICE_ID)、
+ * packages/cookie(DEFAULT_COOKIE_EXPIRES_DAYS = 30,path=/,sameSite=lax,一级域)。
+ */
+export const DEVICE_ID_COOKIE = 'device_id'
+export const DEVICE_ID_STORAGE_KEY = 'lb_device_id'
+const DEVICE_ID_MAX_AGE_SECONDS = 30 * 24 * 60 * 60
+
+/** 主站给设备号加的「-域名后两段」后缀(abc123 → abc123-longbridge.com),同主站 withDomainSuffix */
+export function withDeviceIdDomainSuffix(id: string, hostname: string): string {
+  if (!hostname) return id
+  return `${id}-${hostname.split('.').slice(-2).join('.')}`
+}
+
+/** 一级域(.longbridge.com),本地返回 undefined;同主站 packages/cookie getCookieDomain */
+export function cookieDomain(hostname: string): string | undefined {
+  if (!hostname || hostname === 'localhost' || hostname === '127.0.0.1') return undefined
+  const parts = hostname.split('.')
+  return parts.length >= 2 ? `.${parts.slice(-2).join('.')}` : undefined
+}
+
+/** 拼写入 document.cookie 的设备号 cookie,属性与主站 setCookie 默认值一致 */
+export function deviceIdCookieString(id: string, opts: { hostname: string; https: boolean }): string {
+  const domain = cookieDomain(opts.hostname)
+  return [
+    `${DEVICE_ID_COOKIE}=${encodeURIComponent(id)}`,
+    'path=/',
+    `max-age=${DEVICE_ID_MAX_AGE_SECONDS}`,
+    'samesite=lax',
+    ...(domain ? [`domain=${domain}`] : []),
+    ...(opts.https ? ['secure'] : []),
+  ].join('; ')
+}
+
+/**
+ * 已有的设备号：先看 cookie,再看 localStorage(主站两处都写)。
+ * fromStorage 为 true 表示只在 localStorage 里有，调用方要把它回写 cookie。
+ */
+export function pickCachedDeviceId(opts: { cookie: string; stored: string | null | undefined }): { id: string; fromStorage: boolean } | undefined {
+  const fromCookie = readCookieFrom(opts.cookie, DEVICE_ID_COOKIE)
+  if (fromCookie) return { id: fromCookie, fromStorage: false }
+  if (opts.stored) return { id: opts.stored, fromStorage: true }
+  return undefined
 }

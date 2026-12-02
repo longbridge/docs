@@ -1,5 +1,15 @@
 import { describe, expect, test } from 'bun:test'
-import { commonProperties, isProductionHost, readCookieFrom, sensorsServerUrl, stripDeviceIdDomainSuffix } from '../src/lib/sensors-core'
+import {
+  commonProperties,
+  cookieDomain,
+  deviceIdCookieString,
+  isProductionHost,
+  pickCachedDeviceId,
+  readCookieFrom,
+  sensorsServerUrl,
+  stripDeviceIdDomainSuffix,
+  withDeviceIdDomainSuffix,
+} from '../src/lib/sensors-core'
 
 describe('sensorsServerUrl', () => {
   test('正式域名报 production', () => {
@@ -49,5 +59,35 @@ describe('commonProperties', () => {
       user_agent: 'UA',
       site: 'longbridge.com',
     })
+  })
+})
+
+describe('设备号补生成', () => {
+  test('加域名后缀，与 stripDeviceIdDomainSuffix 互逆', () => {
+    expect(withDeviceIdDomainSuffix('fp123', 'longbridge.com')).toBe('fp123-longbridge.com')
+    expect(stripDeviceIdDomainSuffix(withDeviceIdDomainSuffix('fp123', 'www.longbridge.com'), 'www.longbridge.com')).toBe('fp123')
+    expect(withDeviceIdDomainSuffix('fp123', '')).toBe('fp123')
+  })
+  test('一级域，本地不写 domain', () => {
+    expect(cookieDomain('longbridge.com')).toBe('.longbridge.com')
+    expect(cookieDomain('www.longbridge.xyz')).toBe('.longbridge.xyz')
+    expect(cookieDomain('localhost')).toBeUndefined()
+    expect(cookieDomain('127.0.0.1')).toBeUndefined()
+  })
+  test('cookie 字符串与主站默认属性一致', () => {
+    expect(deviceIdCookieString('fp123-longbridge.com', { hostname: 'longbridge.com', https: true })).toBe(
+      'device_id=fp123-longbridge.com; path=/; max-age=2592000; samesite=lax; domain=.longbridge.com; secure',
+    )
+    expect(deviceIdCookieString('a b', { hostname: 'localhost', https: false })).toBe('device_id=a%20b; path=/; max-age=2592000; samesite=lax')
+  })
+  test('先用 cookie,再用 localStorage,都没有返回 undefined', () => {
+    expect(pickCachedDeviceId({ cookie: 'device_id=c1', stored: 's1' })).toEqual({ id: 'c1', fromStorage: false })
+    expect(pickCachedDeviceId({ cookie: 'x=1', stored: 's1' })).toEqual({ id: 's1', fromStorage: true })
+    expect(pickCachedDeviceId({ cookie: '', stored: null })).toBeUndefined()
+    expect(pickCachedDeviceId({ cookie: '', stored: '' })).toBeUndefined()
+  })
+  test('写入的 cookie 能被 commonProperties 读到并去后缀', () => {
+    const cookie = deviceIdCookieString('fp123-longbridge.com', { hostname: 'longbridge.com', https: true }).split('; ')[0]
+    expect(commonProperties({ cookie, hostname: 'longbridge.com', userAgent: 'UA' }).web_deviceId).toBe('fp123')
   })
 })
