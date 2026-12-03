@@ -1,5 +1,5 @@
 import { describe, expect, test } from 'bun:test'
-import { cleanTitle, flattenTopics, normalizeTree, parseTopicFile, parseTopicUrl, renderTopicFile } from '../src/lib/content-format'
+import { cleanTitle, demoteH1, flattenTopics, normalizeTree, parseSitemapTopics, parseTopicFile, parseTopicUrl, renderTopicFile } from '../src/lib/content-format'
 import { fmt } from '../src/lib/i18n'
 import { buildNav, locateArticle } from '../src/lib/nav-core'
 
@@ -83,4 +83,28 @@ test('fmt picks the English plural suffix from count', () => {
   expect(fmt('Expand {count} more article{s}', { count: 1 })).toBe('Expand 1 more article')
   expect(fmt('Expand {count} more article{s}', { count: 9 })).toBe('Expand 9 more articles')
   expect(fmt('展開更多 {count} 篇', { count: 1 })).toBe('展開更多 1 篇')
+})
+
+describe('全量文章', () => {
+  const XML = `<urlset>
+  <url><loc>https://longbridge.com/hk/zh-HK/support/topics/28nggs8/16gwnlx</loc></url>
+  <url><loc>https://longbridge.com/hk/en/support/topics/48l80xd/27b59wr</loc></url>
+  <url><loc>https://longbridge.com/hk/support/topics/misc/account_qa</loc></url>
+  <url><loc>https://longbridge.com/sg/zh-HK/support/topics/Other/privacy-policy</loc></url>
+  <url><loc>https://longbridge.com/hk/zh-HK/support</loc></url>
+</urlset>`
+
+  test('parseSitemapTopics 只取本地区本语言的文章地址(默认语言段可省略)', () => {
+    expect(parseSitemapTopics(XML, 'hk', 'zh-HK', 'zh-HK')).toEqual([
+      { categorySlug: '28nggs8', slug: '16gwnlx' },
+      { categorySlug: 'misc', slug: 'account_qa' },
+    ])
+    expect(parseSitemapTopics(XML, 'hk', 'en', 'zh-HK')).toEqual([{ categorySlug: '48l80xd', slug: '27b59wr' }])
+    expect(parseSitemapTopics(XML, 'sg', 'en', 'en')).toEqual([])
+  })
+
+  test('demoteH1 把正文里的 h1 降成 h2,页面只留模板标题一个 H1', () => {
+    expect(demoteH1('<H1 class="x">A</H1><p>b</p><h1>C</h1><h10>')).toBe('<h2 class="x">A</h2><p>b</p><h2>C</h2><h10>')
+    expect(demoteH1('<h2>keep</h2>')).toBe('<h2>keep</h2>')
+  })
 })

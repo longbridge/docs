@@ -79,6 +79,26 @@ export function parseTopicUrl(url?: string): { categorySlug: string; slug: strin
   }
 }
 
+/**
+ * 帮助中心网站地图(longbridge.com/sitemaps/{locale}/help-center/sitemap.xml)里本地区、本语言的文章地址。
+ * 地图里默认语言也写出语言段(/hk/zh-HK/…),两种写法都认。只作同步时补全文章清单的来源之一。
+ */
+export function parseSitemapTopics(xml: string, region: string, locale: string, defaultLocale: string): { categorySlug: string; slug: string }[] {
+  const seg = locale === defaultLocale ? `(?:/${locale})?` : `/${locale}`
+  const re = new RegExp(`^https?://[^/]+/${region}${seg}/support/topics/([^/?#]+)/([^/?#]+)$`)
+  const out: { categorySlug: string; slug: string }[] = []
+  for (const m of xml.matchAll(/<loc>\s*([^<\s]+)\s*<\/loc>/g)) {
+    const hit = m[1].match(re)
+    if (hit) out.push({ categorySlug: decodeURIComponent(hit[1]), slug: decodeURIComponent(hit[2]) })
+  }
+  return out
+}
+
+/** CMS 正文里的 h1 降成 h2:页面标题已是唯一的 H1(构建页与兜底页运行时共用) */
+export function demoteH1(html: string): string {
+  return html.replace(/<(\/?)h1(?=[\s>\/])/gi, '<$1h2')
+}
+
 const FRONTMATTER_KEYS = ['title', 'topic_id', 'category_slug', 'updated_at', 'seo_title', 'seo_description', 'related'] as const
 
 export function renderTopicFile(t: TopicRecord): string {
