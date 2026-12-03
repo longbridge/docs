@@ -10,8 +10,8 @@ import '../styles/article.css'
 import '../styles/toc.css'
 import '../styles/topic.css'
 
-// 兜底页：静态产物里没有的路径(隐藏分类下的文章、构建后才发布的文章、根本不存在的地址)由 nginx
-// 回这个页，不再转发旧站。文章地址由 scripts/topic-fallback.ts 运行时拉详情渲染，拉不到显示「文檔建設中」。
+// 兜底页：静态产物里没有的路径(构建后才发布的文章、根本不存在的地址)由 nginx 回这个页。
+// 构建时已为 CMS 里能找到的全部文章出了静态页(scripts/fetch-support.ts),这里只兜构建之后的变化。文章地址由 scripts/topic-fallback.ts 运行时拉详情渲染，拉不到显示「文檔建設中」。
 // canonical / hreflang / 语言切换链接里的分类段和 slug 由 nginx sub_filter 换成请求里的值(见 TOPIC_SLUG_TOKEN)
 const locale = Astro.locals.locale
 const d = getDict(locale)
@@ -59,7 +59,8 @@ const DOC_ICON = '<svg viewBox="0 0 24 24" width="56" height="56" fill="none" st
 
       <div class="topic-fallback__state" data-fallback-empty hidden>
         <span class="topic-fallback__icon" set:html={DOC_ICON} />
-        <h1 class="topic-fallback__title">{d.notFoundTitle}</h1>
+        <!-- 页面只留一个 H1(上面的文章标题);提示语用 h2,样式由类名决定 -->
+        <h2 class="topic-fallback__title">{d.notFoundTitle}</h2>
         <p class="topic-fallback__desc">{d.notFoundDesc}</p>
         <a class="topic-fallback__btn" href={localePath(locale, HOME_PATH)}>{d.backToHome}</a>
       </div>
