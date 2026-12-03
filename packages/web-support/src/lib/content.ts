@@ -1,5 +1,6 @@
 import { existsSync, readFileSync, readdirSync } from 'node:fs'
 import { join } from 'node:path'
+import type { ImageMetaMap } from './article-images'
 import { parseTopicFile, type RecommendedTopic, type SupportCategory, type TopicRecord } from './content-format'
 import { buildNav, type NavCategory } from './nav-core'
 
@@ -37,4 +38,12 @@ export function getContent(locale: string): LocaleContent {
   const content = { tree, nav: buildNav(tree), recommended: readJson<RecommendedTopic[]>(join(dir, '_recommended.json'), []), topics }
   cache.set(locale, content)
   return content
+}
+
+let imageMeta: ImageMetaMap | undefined
+
+/** 正文图片的格式和尺寸(同步时生成 docs/_images.json);没有这个文件时返回空表，图片只加懒加载 */
+export function getImageMeta(): ImageMetaMap {
+  imageMeta ??= readJson<ImageMetaMap>(join(DOCS_DIR, '_images.json'), {})
+  return imageMeta
 }

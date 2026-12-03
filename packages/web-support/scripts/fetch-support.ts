@@ -10,6 +10,7 @@
 import { mkdirSync, readdirSync, rmSync, writeFileSync, existsSync } from 'node:fs'
 import { join } from 'node:path'
 import { DEFAULT_API_HOST, getRegion, supportHeaders } from '../region.mjs'
+import { updateImageMeta } from './image-meta'
 import { cleanTitle, normalizeTree, parseTopicUrl, flattenTopics, renderTopicFile, type SupportCategory, type TopicRecord, type RecommendedTopic } from '../src/lib/content-format'
 
 const regionFlag = process.argv.indexOf('--region')
@@ -138,5 +139,11 @@ if (existsSync(DOCS_DIR)) {
   for (const d of readdirSync(DOCS_DIR, { withFileTypes: true })) {
     if (d.isDirectory() && !region.locales.includes(d.name)) rmSync(join(DOCS_DIR, d.name), { recursive: true })
   }
+}
+// 正文图片的格式和尺寸(构建时加 !web、写宽高用);尽力而为，失败不影响同步
+try {
+  await updateImageMeta(DOCS_DIR)
+} catch (err) {
+  console.warn(`[sync] ${region.code} image meta skipped:`, err)
 }
 console.log(`[sync] ${region.code} done → ${DOCS_DIR}`)
