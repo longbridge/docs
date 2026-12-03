@@ -1,0 +1,7 @@
+# 不在任何 CMS 列表接口(分类树、分类文章列表)和帮助中心网站地图里、但详情接口能打开且有外部流量的文章。
+# 同步时并入全量文章清单(scripts/fetch-support.ts),拉不到详情的自动跳过。每行「分类段/slug」,# 开头为注释。
+# 来源:2026-12 搜索控制台近 3 个月有展示的帮助中心地址，逐个用详情接口核对过。
+Other/privacy-policy
+us-trade/user-agreement
+accountopening/account-risk-disclosure-statement
+Withdrawal/bank-auth-atome
