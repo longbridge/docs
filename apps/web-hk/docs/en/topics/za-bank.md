@@ -2,7 +2,7 @@
 title: "How to complete a wire transfer? (ZA Bank)"
 topic_id: "1654"
 category_slug: "depositfunds"
-updated_at: "1784789432"
+updated_at: "1796369797"
 seo_title: "Wire Transfer Guide (ZA Bank) | Hong Kong | Longbridge"
 seo_description: "Step-by-step guide to completing a wire transfer (ZA Bank) on the Longbridge HK account, including processing times and any fees involved."
 related: [{"categorySlug":"depositfunds","slug":"41fajdm","title":"Guide to depositing"},{"categorySlug":"depositfunds","slug":"online-banking-transfer","title":"General Instructions For Online Banking Transfer (Hong Kong Regional Banks)"},{"categorySlug":"depositfunds","slug":"hk-fps","title":"How to complete FPS transfer deposit? (General guide for Hong Kong banks)"},{"categorySlug":"depositfunds","slug":"hk-atm","title":"How do I deposit at an ATM or counter ?"},{"categorySlug":"depositfunds","slug":"hk-cheque","title":"How do I deposit a check?"}]

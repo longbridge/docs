@@ -2,7 +2,7 @@
 title: "Longbridge AI Register&First Question Refer Bonus"
 topic_id: "29725"
 category_slug: "ongoingcampaigns"
-updated_at: "1790764254"
+updated_at: "1796365704"
 seo_title: "Longbridge AI Register&First Question Refer | Hong Kong | Longbridge"
 seo_description: "Find quick answers about longbridge AI Register&First Question Refer Bonus on Longbridge HK, including the key rules and requirements to know."
 related: [{"categorySlug":"ongoingcampaigns","slug":"bvbkdx","title":"LongbridgeAI x RentSmart Activity Rules"},{"categorySlug":"ongoingcampaigns","slug":"4fc2cd","title":"LongbridgeAI \"Grow Your AI Assistant\" Challenge Rules"},{"categorySlug":"ongoingcampaigns","slug":"e61ked","title":"LongbridgeAI x CHARGESPOT"},{"categorySlug":"ongoingcampaigns","slug":"z2no0b","title":"Exclusive Deposit Rewards: Terms and Conditions"},{"categorySlug":"ongoingcampaigns","slug":"glf09v","title":"Options Beginner Welcome gifts (December 2026)"}]

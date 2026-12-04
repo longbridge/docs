@@ -2,7 +2,7 @@
 title: "General Instructions For Online Banking Transfer (Hong Kong Regional Banks)"
 topic_id: "1551"
 category_slug: "depositfunds"
-updated_at: "1784789423"
+updated_at: "1796368011"
 seo_title: "General (Hong Kong Regional Banks) | Hong Kong | Longbridge"
 seo_description: "Step-by-step guide to general Instructions For Online Banking Transfer (Hong Kong Regional Banks) on the Longbridge HK account, including processing times and…"
 related: [{"categorySlug":"depositfunds","slug":"41fajdm","title":"Guide to depositing"},{"categorySlug":"depositfunds","slug":"hk-fps","title":"How to complete FPS transfer deposit? (General guide for Hong Kong banks)"},{"categorySlug":"depositfunds","slug":"hk-atm","title":"How do I deposit at an ATM or counter ?"},{"categorySlug":"depositfunds","slug":"hk-cheque","title":"How do I deposit a check?"},{"categorySlug":"depositfunds","slug":"hk-edda-deposit","title":"How to complete eDDA authorization for deposit?"}]
