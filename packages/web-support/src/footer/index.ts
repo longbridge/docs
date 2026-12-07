@@ -181,7 +181,7 @@ export function sgFooter(locale: string) {
         { label: t('footer.terms.customer_agreement'), href: 'https://assets.lbctrl.com/uploads/ff47fc7a-fd06-4434-9c55-9d22af9b89b6/6259aa815eaf47afa4007deb4caf4c4d.pdf', external: true },
         { label: t('footer.terms.privacy'), href: support('Other/privacy-policy'), external: true },
         { label: t('footer.terms.terms'), href: 'https://assets.lbctrl.com/uploads/71526691-ef72-4fd1-ac03-0c47cf59e720/0b7a0a7f74435118472232d2d4268e8c.pdf', external: true },
-        { label: t('footer.terms.best_execution'), href: 'https://assets.lbctrl.com/uploads/84fe99c1-85d8-4837-8901-9082bd9af338/4b919b3f7f994ff4480e17cfb42279c6.pdf', external: true },
+        { label: t('footer.terms.best_execution'), href: 'https://assets.lbctrl.com/uploads/c3856398-e6bd-40d8-8418-b5db74b347dd/4b919b3f7f994ff4480e17cfb42279c6_2026.pdf', external: true },
         { label: t('footer.terms.risk_disclosure'), href: support('accountopening/account-risk-disclosure-statement'), external: true },
         { label: t('footer_18'), href: support('accountopening/safe'), external: true },
       ],
