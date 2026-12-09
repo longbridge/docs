@@ -7,7 +7,7 @@ import { getContent, getImageMeta } from '../lib/content'
 import { optimizeArticleImages } from '../lib/article-images'
 import { getDict } from '../lib/i18n'
 import { locateArticle } from '../lib/nav-core'
-import { HOME_PATH, TOPIC_CAT_TOKEN, canonicalUrl, formatTitle, localePath, stripHtml, topicPath } from '../lib/site'
+import { HOME_PATH, canonicalUrl, formatTitle, localePath, stripHtml, topicPath } from '../lib/site'
 import '../styles/article.css'
 import '../styles/toc.css'
 import '../styles/topic.css'
@@ -21,10 +21,10 @@ const { nav, topics } = getContent(locale)
 const topic = topics.get(slug)!
 const loc = locateArticle(nav, slug)
 
-// 站内链接用文章直属分类;SEO 地址(canonical 等)与现网一样跟随请求里的分类段：构建产物写占位符，
-// 由 nginx 替换(见 TOPIC_CAT_TOKEN)。dev 没有 nginx,直接用直属分类
-const href = localePath(locale, topicPath(topic.categorySlug, slug))
-const pagePath = topicPath(import.meta.env.DEV ? topic.categorySlug : TOPIC_CAT_TOKEN, slug)
+// 站内链接和 SEO 地址(canonical / og:url / hreflang / llms / 面包屑)统一用文章直属分类(即导航里的正式分类)。
+// 产物按 slug 只有一份，任意分类段都能打开同一篇；若跟随请求里的分类段，同一篇会出现多个自指 canonical
+const pagePath = topicPath(topic.categorySlug, slug)
+const href = localePath(locale, pagePath)
 const plain = stripHtml(topic.content)
 // 正文图片：静态图加 !web、写宽高、首图高优先级、其余懒加载(见 lib/article-images.ts)
 const bodyHtml = optimizeArticleImages(topic.content, getImageMeta())

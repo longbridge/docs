@@ -3,10 +3,9 @@ export const HOME_PATH = '/support'
 export const topicPath = (categorySlug: string, slug: string) => `/support/topics/${categorySlug}/${slug}`
 
 /**
- * 文章页 SEO 地址(canonical / og:url / hreflang / llms / 面包屑)里的分类段占位符。
- * 现网 canonical 跟随请求 URL 里的分类段，而产物按 slug 只有一份，故由 nginx sub_filter
+ * 兜底页 SEO 地址里的分类段占位符。兜底页构建时不知道是哪篇文章，由 nginx sub_filter
  * 在响应时替换成请求里的分类段(websites-nginx _hk_sg_support_docs_body.conf)。
- * 只能出现在 HTML 里，nginx 只对 text/html 做替换。
+ * 有静态产物的文章页直接写直属分类，不用它。只能出现在 HTML 里，nginx 只对 text/html 做替换。
  */
 export const TOPIC_CAT_TOKEN = '__lb_topic_cat__'
 
