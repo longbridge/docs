@@ -14,7 +14,7 @@ export const SITE_ORIGIN = 'https://longbridge.com'
 export const OG_IMAGE = 'https://assets.lbctrl.com/uploads/b510b04f-9238-4fe0-b39d-11e076876ac1/longbridge-og.png!web'
 export const FAVICON = 'https://assets.wbrks.com/assets/logo/logo1.png'
 
-export { HOME_PATH, TOPIC_CAT_TOKEN, TOPIC_SLUG_TOKEN, topicPath } from './paths'
+export { HOME_PATH, TOPIC_CAT_TOKEN, TOPIC_SLUG_TOKEN, localesWithTopic, topicPath } from './paths'
 
 /**
  * 站内页面路径(以 /support 开头)→ 对外路径。默认语言不带语言段(/hk/support),
@@ -26,8 +26,9 @@ export function localePath(locale: string, p: string): string {
 
 export const canonicalUrl = (locale: string, p: string) => SITE_ORIGIN + localePath(locale, p)
 
-export function alternates(p: string): { hreflang: string; href: string }[] {
-  return REGION.locales.map((l) => ({ hreflang: REGION.hreflang[l], href: canonicalUrl(l, p) }))
+/** locales:这个页面实际存在的语言(默认全部);只给它们输出 hreflang */
+export function alternates(p: string, locales: readonly string[] = REGION.locales): { hreflang: string; href: string }[] {
+  return locales.map((l) => ({ hreflang: REGION.hreflang[l], href: canonicalUrl(l, p) }))
 }
 
 /** 标题格式同现网 formatTitle:中文「标题｜長橋證券」,英文「Title | Longbridge」 */

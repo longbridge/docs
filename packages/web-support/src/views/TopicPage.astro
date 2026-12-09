@@ -8,7 +8,7 @@ import { optimizeArticleImages } from '../lib/article-images'
 import { demoteH1 } from '../lib/content-format'
 import { getDict } from '../lib/i18n'
 import { locateArticle } from '../lib/nav-core'
-import { HOME_PATH, canonicalUrl, formatTitle, localePath, stripHtml, topicPath } from '../lib/site'
+import { HOME_PATH, REGION, canonicalUrl, formatTitle, localePath, localesWithTopic, stripHtml, topicPath } from '../lib/site'
 import '../styles/article.css'
 import '../styles/toc.css'
 import '../styles/topic.css'
@@ -30,6 +30,8 @@ const plain = stripHtml(topic.content)
 // 正文图片：静态图加 !web、写宽高、首图高优先级、其余懒加载(见 lib/article-images.ts)
 const bodyHtml = optimizeArticleImages(demoteH1(topic.content), getImageMeta())
 const rawTitle = topic.seoTitle || topic.title
+// 有的文章只有部分语言版本(如只有中文),hreflang 只声明有静态页的语言
+const hreflangLocales = localesWithTopic(REGION.locales, slug, (l, s) => getContent(l).topics.has(s))
 const description = topic.seoDescription || plain.slice(0, 160) || rawTitle
 
 // 相关文章：优先 CMS 的 other_topics(现网口径),为空时补同分组文章，保持 US 两栏版式
@@ -56,7 +58,7 @@ const jsonLd = [
 ]
 ---
 
-<BaseLayout title={formatTitle(locale, rawTitle)} description={description} pagePath={pagePath} ogType="article" jsonLd={jsonLd} currentSlug={slug} footerInContent>
+<BaseLayout title={formatTitle(locale, rawTitle)} description={description} pagePath={pagePath} hreflangLocales={hreflangLocales} ogType="article" jsonLd={jsonLd} currentSlug={slug} footerInContent>
   <div class="article-page">
     <aside class="article-page__aside side-tree" aria-label={d.categories}>
       <SideTree nav={nav} currentSlug={slug} />

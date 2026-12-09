@@ -2,6 +2,7 @@ import { describe, expect, test } from 'bun:test'
 import { cleanTitle, demoteH1, flattenTopics, normalizeTree, parseSitemapTopics, parseTopicFile, parseTopicUrl, renderTopicFile } from '../src/lib/content-format'
 import { fmt } from '../src/lib/i18n'
 import { buildNav, locateArticle } from '../src/lib/nav-core'
+import { distFileOf, localesWithTopic } from '../src/lib/paths'
 
 // 接口原始形状(PascalCase),取自 categories_tree 实际返回
 const RAW = [
@@ -106,5 +107,26 @@ describe('全量文章', () => {
   test('demoteH1 把正文里的 h1 降成 h2,页面只留模板标题一个 H1', () => {
     expect(demoteH1('<H1 class="x">A</H1><p>b</p><h1>C</h1><h10>')).toBe('<h2 class="x">A</h2><p>b</p><h2>C</h2><h10>')
     expect(demoteH1('<h2>keep</h2>')).toBe('<h2>keep</h2>')
+  })
+})
+
+describe('hreflang 只列有静态页的语言', () => {
+  const HK = ['zh-HK', 'en', 'zh-CN']
+  // 只有中文版的文章(CMS 没有英文版)
+  const have: Record<string, Set<string>> = { 'zh-HK': new Set(['91xglo', 'a1']), 'en': new Set(['a1']), 'zh-CN': new Set(['91xglo', 'a1']) }
+  const has = (l: string, s: string) => have[l].has(s)
+
+  test('localesWithTopic 去掉没有这篇的语言，保持地区语言顺序', () => {
+    expect(localesWithTopic(HK, '91xglo', has)).toEqual(['zh-HK', 'zh-CN'])
+    expect(localesWithTopic(HK, 'a1', has)).toEqual(['zh-HK', 'en', 'zh-CN'])
+  })
+
+  test('distFileOf 把 hreflang 地址对到产物文件(默认语言不带语言段)', () => {
+    const o = { origin: 'https://longbridge.com', region: 'hk', locales: HK, defaultLocale: 'zh-HK' }
+    expect(distFileOf('https://longbridge.com/hk/support/topics/__lb_topic_cat__/91xglo', o)).toBe('support/topics/91xglo.html')
+    expect(distFileOf('https://longbridge.com/hk/en/support/topics/misc/91xglo', o)).toBe('en/support/topics/91xglo.html')
+    expect(distFileOf('https://longbridge.com/hk/zh-CN/support', o)).toBe('zh-CN/support.html')
+    expect(distFileOf('https://longbridge.com/sg/en/support', o)).toBeNull()
+    expect(distFileOf('https://longbridge.com/hk/zh-HK/support', o)).toBeNull()
   })
 })

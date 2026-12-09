@@ -22,6 +22,8 @@ interface Props {
   keywords?: string
   /** 站内页面路径(/support…),用于 canonical / hreflang / 语言切换 */
   pagePath: string
+  /** 这个页面有静态页的语言，hreflang 只列这些;不传为地区全部语言 */
+  hreflangLocales?: string[]
   ogType?: 'website' | 'article'
   /** 追加到 @graph 的 JSON-LD 节点(Organization / WebSite 已内置) */
   jsonLd?: Record<string, unknown>[]
@@ -32,7 +34,7 @@ interface Props {
   footerInContent?: boolean
 }
 
-const { title, description, keywords, pagePath, ogType = 'website', jsonLd = [], isHome = false, currentSlug, footerInContent = false } = Astro.props
+const { title, description, keywords, pagePath, hreflangLocales, ogType = 'website', jsonLd = [], isHome = false, currentSlug, footerInContent = false } = Astro.props
 const locale = Astro.locals.locale
 const d = getDict(locale)
 const canonical = canonicalUrl(locale, pagePath)
@@ -99,7 +101,7 @@ const clientConfig = {
     {/* llms 发现指针：.md / llms.txt 由后端 portal-rs 实时生成，nginx 拦截转发，这里只声明 */}
     <link rel="alternate" type="text/markdown" href={`${canonical}.md`} />
     <link rel="alternate" type="text/plain" href={`${canonical}/llms.txt`} />
-    {alternates(pagePath).map((a) => <link rel="alternate" hreflang={a.hreflang} href={a.href} />)}
+    {alternates(pagePath, hreflangLocales).map((a) => <link rel="alternate" hreflang={a.hreflang} href={a.href} />)}
     <meta property="og:type" content={ogType} />
     <meta property="og:site_name" content="Longbridge" />
     <meta property="og:title" content={title} />
