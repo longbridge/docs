@@ -2,7 +2,7 @@
 title: "如何注销账号？"
 topic_id: "6293"
 category_slug: "accountfaqs"
-updated_at: "1794365623"
+updated_at: "1796804693"
 seo_title: "如何注销您的长桥账户：操作指南"
 seo_description: "了解如何安全高效地终止您的长桥账户。按照步骤联系客户服务，结清未结余额，并解除关联账户。了解账户关闭的影响以及重新开户的相关规定。"
 related: [{"categorySlug":"accountfaqs","slug":"accounttypes","title":"有哪些可用的帐户类型？"},{"categorySlug":"accountfaqs","slug":"safe","title":"Long Bridge Securities Pte. Ltd. 值得信赖吗？"},{"categorySlug":"accountfaqs","slug":"accredited-investor","title":"什么是合格投资者 (AI)？"},{"categorySlug":"accountfaqs","slug":"nl0lyo","title":"关于适用于从中国大陆访问服务的客户服务调整的通知"}]

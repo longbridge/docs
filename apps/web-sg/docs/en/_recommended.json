@@ -20,6 +20,16 @@
     "title": "Why was my deposit unsuccessful?"
   },
   {
+    "slug": "cashplus-rules",
+    "categorySlug": "cashplus",
+    "title": "Cash Plus Guidelines"
+  },
+  {
+    "slug": "fcmbsz",
+    "categorySlug": "marketoverview",
+    "title": "Cost Distribution"
+  },
+  {
     "slug": "totalassets",
     "categorySlug": "fundsoverview",
     "title": "Total Assets-Description of Field Indicators"

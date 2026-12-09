@@ -1,0 +1,8 @@
+---
+title: "存量用户安装更新 App 指引"
+topic_id: "21804"
+category_slug: "28nggs8"
+updated_at: "1721789810"
+related: []
+---
+<h3>一、苹果手机用户更新</h3><h4><strong>1. 自动更新</strong></h4><p>苹果手机设置页，点击「设置」-「App Store」-「App 更新」。</p><p><i>（注意：如设置自动更新，则您手机上安装的所有 App都将自动更新。）</i></p><figure class="image"><img src="https://pub.pbkrs.com/social/2024/0/FfY6p7LysfTYGq7bho1y1yTitBGNVTpp.jpg"></figure><h4>2. 手动更新</h4><p>打开 App Store，点击右上角头像进入账户页面，通过下方更新列表，或点击「已购项目」查看此前已购 App 的状态，手动更新长桥 App。</p><figure class="image"><img src="https://pub.pbkrs.com/social/2024/0/jnTT3qU8UaW7gomoCj3D2NPtpRGyNLtT.jpg"></figure><h3>二、苹果手机用户下载</h3><h4><strong>1. 苹果手机老用户</strong></h4><p>直接进入 App Store 下载。点击右上角的头像，进入【账户】页面， 点击【已购项目】，选择【不在此iPhone上】按钮，查看已安装过的 APP，下载安装长桥 App。</p><figure class="image"><img src="https://pub.pbkrs.com/social/2024/0/e4jSpKqXwRYUrSLjeRuhsoy7bdMubPfC.jpg"></figure><h4><strong>2. 更换苹果手机的存量用户、苹果手机老用户但仅使用长桥桌面端的存量用户</strong></h4><p>更改 App Store 地区后搜索下载</p><figure class="image"><img src="https://pub.pbkrs.com/social/2024/0/vdiE8PrFVoUcoWJGicfTvABgSB2jzsee.jpg"></figure><h3>三、安卓手机<strong>存量用户</strong></h3><h4><strong>1. 安卓用户更新</strong></h4><p><strong>更新提醒：</strong></p><p>当 App 全量更新后，您启动 App 时会收到升级弹窗提醒，您可以点击「立即更新」更新到最新 App 版本。</p><p><strong>手动更新</strong></p><p>打开长桥 App，进入「我的」页面，点击「设置」，在「设置」-「关于」-「检查更新」中，检查并更新至最新版本。</p><figure class="image"><img src="https://pub.pbkrs.com/social/2024/0/911x2rLz68AZ5G3BxvFb62SLmRCbecw3.jpg"></figure><h4><strong>2. 更换手机的安卓存量用户下载</strong></h4><p>如果您不慎删除了App，或更换新的安卓手机，您可直接通过以下链接下载并安装 App：<a href="https://static.lbctrl.com/app/longbridge-online-release.apk"><u>https://static.lbctrl.com/app/longbridge-online-release.apk</u></a></p>

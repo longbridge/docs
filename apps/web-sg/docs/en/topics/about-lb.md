@@ -1,0 +1,10 @@
+---
+title: "About Longbridge"
+topic_id: "5932"
+category_slug: "Other"
+updated_at: "1750298487"
+seo_title: "About Longbridge: Global Brokerage Platform Powered by Technology"
+seo_description: "Discover Longbridge, an innovative online brokerage platform established in 2019. With 22 financial licenses across global regions, Longbridge leverages technology to lower barriers to global investing and deliver seamless trading experiences."
+related: []
+---
+<p>Longbridge offers an online brokerage platform for global investors, leveraging technology and a robust trading infrastructure to facilitate access to markets. Established in March 2019, Longbridge holds 22 financial licenses and qualifications across the United States, Singapore, Hong Kong and other regions, having secured over USD 150 million in strategic investments from major financial and investment institutions. Its subsidiary, Long Bridge Securities Pte. Ltd. is licensed and regulated by the Monetary Authority of Singapore (MAS) under Capital Markets Services Licence (<a href="https://eservices.mas.gov.sg/fid/institution/detail/246919-LONG-BRIDGE-SECURITIES-PTE-LTD">Licence No. CMS101211</a>), and operates as an Exempt Financial Adviser.</p><p>Longbridge's core management team consists of experienced financial executives from the banking industry and technical experts from leading global internet companies, possessing extensive global financial market experience and outstanding fintech R&amp;D capabilities.</p><p>Longbridge was founded on a shared belief: technological advancements can play a key role in lowering the barriers and costs associated with global investing, thereby improving access to international investment opportunities. Driven by technological innovation, our founding team is committed to leveraging cutting-edge large language model capabilities to connect the entire "explore → inspire → trade" chain of global assets, delivering comprehensive global investment experiences for investors at all levels.</p>

@@ -2,7 +2,7 @@
 title: "如何賬號註銷？"
 topic_id: "6293"
 category_slug: "accountfaqs"
-updated_at: "1794365623"
+updated_at: "1796804693"
 seo_title: "如何註銷您的長橋賬戶：操作指南"
 seo_description: "了解如何安全高效地終止您的長橋帳戶。按照步驟聯繫客戶服務，結清未結餘額，並解除關聯帳戶。了解帳戶關閉的影響以及重新開戶的相關規定。\n\n"
 related: [{"categorySlug":"accountfaqs","slug":"accounttypes","title":"有哪些可用的帳戶類型？"},{"categorySlug":"accountfaqs","slug":"safe","title":"Long Bridge Securities Pte. Ltd. 值得信賴嗎？"},{"categorySlug":"accountfaqs","slug":"accredited-investor","title":"什麼是合格投資者 (AI)？"},{"categorySlug":"accountfaqs","slug":"nl0lyo","title":"關於適用於從中國大陸訪問服務的客户服務調整的通知"}]

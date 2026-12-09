@@ -1,0 +1,8 @@
+---
+title: "存量用戶安裝更新 App 指引"
+topic_id: "21804"
+category_slug: "28nggs8"
+updated_at: "1721789810"
+related: []
+---
+<h3>一、蘋果手機用户更新</h3><h4><strong>1. 自動更新</strong></h4><p>蘋果手機設置頁，點擊「設置」-「App Store」-「App 更新」。</p><p><i>（注意：如設置自動更新，則您手機上安裝的所有 App都將自動更新。）</i></p><figure class="image"><img src="https://pub.pbkrs.com/social/2024/0/FfY6p7LysfTYGq7bho1y1yTitBGNVTpp.jpg"></figure><h4>2. 手動更新</h4><p>打開 App Store，點擊右上角頭像進入賬户頁面，通過下方更新列表，或點擊「已購項目」查看此前已購 App 的狀態，手動更新長橋 App。</p><figure class="image"><img src="https://pub.pbkrs.com/social/2024/0/jnTT3qU8UaW7gomoCj3D2NPtpRGyNLtT.jpg"></figure><h3>二、蘋果手機用户下載</h3><h4><strong>1. 蘋果手機老用户</strong></h4><p>直接進入 App Store 下載。點擊右上角的頭像，進入【賬户】頁面， 點擊【已購項目】，選擇【不在此iPhone上】按鈕，查看已安裝過的 APP，下載安裝長橋 App。</p><figure class="image"><img src="https://pub.pbkrs.com/social/2024/0/e4jSpKqXwRYUrSLjeRuhsoy7bdMubPfC.jpg"></figure><h4><strong>2. 更換蘋果手機的存量用户、蘋果手機老用户但僅使用長橋桌面端的存量用户</strong></h4><p>更改 App Store 地區後搜索下載</p><figure class="image"><img src="https://pub.pbkrs.com/social/2024/0/vdiE8PrFVoUcoWJGicfTvABgSB2jzsee.jpg"></figure><h3>三、安卓手機<strong>存量用户</strong></h3><h4><strong>1. 安卓用户更新</strong></h4><p><strong>更新提醒：</strong></p><p>當 App 全量更新後，您啓動 App 時會收到升級彈窗提醒，您可以點擊「立即更新」更新到最新 App 版本。</p><p><strong>手動更新</strong></p><p>打開長橋 App，進入「我的」頁面，點擊「設置」，在「設置」-「關於」-「檢查更新」中，檢查並更新至最新版本。</p><figure class="image"><img src="https://pub.pbkrs.com/social/2024/0/911x2rLz68AZ5G3BxvFb62SLmRCbecw3.jpg"></figure><h4><strong>2. 更換手機的安卓存量用户下載</strong></h4><p>如果您不慎刪除了App，或更換新的安卓手機，您可直接通過以下鏈接下載並安裝 App：<a href="https://static.lbctrl.com/app/longbridge-online-release.apk"><u>https://static.lbctrl.com/app/longbridge-online-release.apk</u></a></p>

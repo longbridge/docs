@@ -20,6 +20,16 @@
     "title": "我的资金为什么无法存入？"
   },
   {
+    "slug": "cashplus-rules",
+    "categorySlug": "cashplus",
+    "title": "余额通交易规则"
+  },
+  {
+    "slug": "fcmbsz",
+    "categorySlug": "marketoverview",
+    "title": "筹码分布"
+  },
+  {
     "slug": "totalassets",
     "categorySlug": "fundsoverview",
     "title": "总资产字段说明"

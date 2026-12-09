@@ -14,7 +14,7 @@
         "topics": [
           {
             "slug": "openanaccount",
-            "title": "如何開立長橋帳戶？"
+            "title": "如何開立長橋賬戶？"
           }
         ],
         "children": []
@@ -658,6 +658,10 @@
     "desc": "",
     "icon": "",
     "topics": [
+      {
+        "slug": "lbaireferral",
+        "title": "LongbridgeAI 邀請好友首問，雙方得 Pro"
+      },
       {
         "slug": "lpd3af",
         "title": "2026 年 12 月長橋財富新客活動"

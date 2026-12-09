@@ -1,0 +1,8 @@
+---
+title: "Batch Import Instructions for Trading"
+topic_id: "10717"
+category_slug: "misc"
+updated_at: "1787120898"
+related: []
+---
+<p>Import specific fields are described as follows:</p><p>(Tip：If you want to set more than one currency for the &#34;single-currency&#34; trading limit type, please fill in more than one record accordingly.)</p><figure class="table" style="width: 100%"><table><colgroup><col style="width: 29.74%"/><col style="width: 15.54%"/><col style="width: 54.72%"/></colgroup><thead><tr><th><strong>Import field names</strong></th><th><span style="color: rgb(0,0,0)">Is it required</span></th><th>Field Description</th></tr></thead><tbody><tr><td>Account No</td><td><span style="color: rgb(0,0,0)">Required</span></td><td>Client's Account Number</td></tr><tr><td>Type</td><td><span style="color: rgb(0,0,0)">Required</span></td><td><span style="color: rgb(0,0,0)">Trading limit type: 1 for &#34;global&#34;, 2 for &#34;single-currency&#34;</span></td></tr><tr><td>Currency</td><td><span style="color: rgb(0,0,0)">Required</span></td><td>eg: HKD</td></tr><tr><td>Trading Limit</td><td><span style="color: rgb(0,0,0)">Required</span></td><td>Limit to numbers, requires &gt;0</td></tr><tr><td>Status</td><td><span style="color: rgb(0,0,0)">Required</span></td><td>Only 1 or 0 can be filled in, 1 means the transaction limit is valid, 0 means the transaction limit is invalid</td></tr><tr><td>Trading Limit Expiration time</td><td><span style="color: rgb(0,0,0)">Required</span></td><td>Expiration time, the format is &#34;2023/3/8&#34;. The system will automatically expire at 18:00:00 on the specified date.</td></tr></tbody></table></figure>

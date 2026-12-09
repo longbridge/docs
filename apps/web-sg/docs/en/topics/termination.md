@@ -2,7 +2,7 @@
 title: "How do I cancel my account？"
 topic_id: "6293"
 category_slug: "accountfaqs"
-updated_at: "1794365623"
+updated_at: "1796804693"
 seo_title: "How do I cancel my account？ | Singapore | Longbridge"
 seo_description: "Get clear answers on how do I cancel my account for your Longbridge Singapore account, including eligibility, setup, and security steps."
 related: [{"categorySlug":"accountfaqs","slug":"accounttypes","title":"What are the available account types?"},{"categorySlug":"accountfaqs","slug":"safe","title":"Is Long Bridge Securities Pte. Ltd. safe?"},{"categorySlug":"accountfaqs","slug":"accredited-investor","title":"What's an Accredited Investor (AI)?"},{"categorySlug":"accountfaqs","slug":"nl0lyo","title":"Notice Regarding Service Adjustments Applicable to Clients Accessing Services from Mainland China"}]

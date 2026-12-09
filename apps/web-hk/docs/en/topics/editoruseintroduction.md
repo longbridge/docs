@@ -1,0 +1,8 @@
+---
+title: "长桥创作编辑器使用教程"
+topic_id: "1788"
+category_slug: "misc"
+updated_at: "1676542865"
+related: []
+---
+<p>欢迎来到长桥创作内容！</p><p>首先请先保存好我们的官方地址：https://longbridgeapp.com/</p><p>可以点击右上角注册账号，请注意完善昵称、头像和简介，完整的个人账号更容易获得社区流量。</p><h3 id="wawufjpd9">发文类型</h3><p>长桥有两类内容：短评/长文。主要区别是长文有标题，短评没有标题。</p><p>点击主页右边即可直接创作内容，或者点进「创作中心」创作。左边推荐栏上方是最近的热门话题，可以在话题下创作，或者创作时带上话题，容易被更多人看见。</p><figure class="image"><img src="https://pub.pbkrs.com/uploads/2022/0/xFwkRBXgTmPpkNXv67ZDU2eTXg3jV27h.jpg"></figure><h3 style="margin-left:0px;" id="rqigh37ag"><strong>如何插入股票？</strong></h3><p style="margin-left:0px;">直接点击「股票」，然后搜索股票名称或代码插入即可。插入相关的个股标的，容易被更多人看见。<br>注意：请不要插入无关的个股，平台不提倡插入无关个股的行为。</p><figure class="image image_resized" style="width:auto;"><img src="https://pub.pbkrs.com/files/202202/ZhUmuRmHWmHbxPhp/image.png"></figure><figure class="image image_resized" style="width:auto;"><img src="https://pub.pbkrs.com/files/202202/935RwHods93PSynj/image.png"></figure><h3 style="margin-left:0px;" id="vxpfcnrt"><strong>如何发布视频？（目前仅支持 B 站视频转载）</strong></h3><p style="margin-left:0px;">粘贴 B 站视频链接即可</p><figure class="image image_resized" style="width:auto;"><img src="https://pub.pbkrs.com/files/202202/CMh2LbAfuB4jC9PC/image.png"></figure><figure class="image image_resized" style="width:auto;"><img src="https://pub.pbkrs.com/files/202202/7S1zbsFM3ZoJWd5m/image.png"></figure><h3 style="margin-left:0px;" id="kqkpusjx8"><strong>额外福利功能：word 解析</strong></h3><figure class="image image_resized" style="width:auto;"><img src="https://pub.pbkrs.com/files/202202/xm9UeP5Z4bfEVr1F/image.png"></figure><p style="margin-left:0px;">我们还为创作者准备了「导入 Word」功能，方便创作者更加快速上传，提高复制粘贴的准确率。如仍有图片问题，请用上传图片尝试！</p>

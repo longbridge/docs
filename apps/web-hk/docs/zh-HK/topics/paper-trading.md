@@ -1,0 +1,8 @@
+---
+title: "模擬交易常見問題匯總"
+topic_id: "17080"
+category_slug: "tradingfaqs"
+updated_at: "1760084907"
+related: []
+---
+<p>本文將快速解答關於模擬交易常見的疑問。</p><p><strong>Q1.模擬賬戶的初始資金是多少？</strong></p><p>800,000 HKD 現金 +3,200,000 HKD 融資額度。</p><p><strong>Q2.模擬交易支持的品類都有什麽？</strong></p><ul><li>港股市場： 股票，窩輪，牛熊證</li><li>美股市場：股票，賣空 ， 期權</li></ul><p><strong>Q3.模擬交易的時間？</strong></p><ul><li>港股市場交易時間：</li></ul><figure class="table"><table><thead><tr><th><strong>開市前時段</strong></th><th>9:00- 9:30</th><th>支持競價限價單（ALO）和競價市價單（AO）</th></tr></thead><tbody><tr><td><strong>持續交易時段</strong></td><td>9:30- 12:00,13:00~16:00</td><td>支持增強限價單（ELO）和市價單（MO）</td></tr><tr><td><strong>收市競價時段</strong></td><td>16:00- 16:10</td><td>支持競價限價單（ALO）和競價市價單（AO）</td></tr></tbody></table></figure><ul><li>美股市場交易時間：</li></ul><figure class="table"><table><tbody><tr><th rowspan="2"><strong>美股盤前交易時段</strong></th><td>4 時正至 9 時 30 分（ET）</td><td> </td></tr><tr><td>夏令時北京時間 16 時正至 21 時 30 分</td><td>冬令時北京時間 17 時正至 22 時 30 分</td></tr><tr><th rowspan="2"><strong>美股盤中交易時段</strong></th><td>9 時 30 分至 16 時正（ET）</td><td> </td></tr><tr><td>夏令時北京時間 21 時 30 分至 4 時正</td><td>冬令時北京時間 22 時 30 分至 5 時正</td></tr><tr><th rowspan="2"><strong>美股盤後交易時段</strong></th><td>16 時正至 20 時正（ET）</td><td> </td></tr><tr><td>夏令時北京時間 4 時正至 8 時正</td><td>冬令時北京時間 5 時正至 9 時正</td></tr></tbody></table></figure><p><strong>Q4.模擬交易支持哪些訂單類型？</strong></p><ul><li>港股市場： 競價限價單，競價市價單，增強限價單，市價單，碎股單，條件訂單（到價買入，到價賣出，反彈買入，回落賣出），網格交易。</li><li>美股市場：限價單，市價單，條件訂單（到價買入，到價賣出，反彈買入，回落賣出），網格交易。</li></ul><p><strong>Q5.模擬交易的撮合規則</strong></p><p>參考買賣擺盤，即當委托買入價大於擺盤賣一價、委托賣出價低於擺盤買一價，即可撮合成交，可嘗試修改訂單為更優的價格以提高成交概率。</p><blockquote><p>註：當前模擬交易系統不提供清結算服務，若發生公司行動會導致盈虧異常。</p></blockquote>

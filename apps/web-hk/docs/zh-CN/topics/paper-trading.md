@@ -1,0 +1,8 @@
+---
+title: "模拟交易常见问题汇总"
+topic_id: "17080"
+category_slug: "tradingfaqs"
+updated_at: "1760084907"
+related: []
+---
+<p>本文将快速解答关于模拟交易常见的疑问。</p><p><strong>Q1.模拟账户的初始资金是多少？</strong></p><p>800,000 HKD 现金 +3,200,000 HKD 融资额度。</p><p><strong>Q2.模拟交易支持的品类都有什么？</strong></p><ul><li>港股市场： 股票，窝轮，牛熊证</li><li>美股市场：股票，卖空 ， 期权</li></ul><p><strong>Q3.模拟交易的时间？</strong></p><ul><li>港股市场交易时间：</li></ul><figure class="table"><table><thead><tr><th><strong>开市前时段</strong></th><th>9:00- 9:30</th><th>支持竞价限价单（ALO）和竞价市价单（AO）</th></tr></thead><tbody><tr><td><strong>持续交易时段</strong></td><td>9:30- 12:00,13:00~16:00</td><td>支持增强限价单（ELO）和市价单（MO）</td></tr><tr><td><strong>收市竞价时段</strong></td><td>16:00- 16:10</td><td>支持竞价限价单（ALO）和竞价市价单（AO）</td></tr></tbody></table></figure><ul><li>美股市场交易时间：</li></ul><figure class="table"><table><tbody><tr><th rowspan="2"><strong>美股盘前交易时段</strong></th><td colspan="2">04:00-9:30（美东时间）</td></tr><tr><td>夏令时北京时间 16:00-21:30</td><td>冬令时北京时间 17:00-22:30</td></tr><tr><th rowspan="2"><strong>美股盘中交易时段</strong></th><td colspan="2">9:30-16:00（美东时间）</td></tr><tr><td>夏令时北京时间 21:30-04:00</td><td>冬令时北京时间 22:30-05:00</td></tr><tr><th rowspan="2"><strong>美股盘后交易时段</strong></th><td colspan="2">16:00-20:00（美东时间）</td></tr><tr><td>夏令时北京时间 4:00-8:00</td><td>冬令时北京时间 5:00-9:00</td></tr></tbody></table></figure><p><strong>Q4.模拟交易支持哪些订单类型？</strong></p><ul><li>港股市场： 竞价限价单，竞价市价单，增强限价单，市价单，碎股单，条件订单（到价买入，到价卖出，反弹买入，回落卖出），网格交易。</li><li>美股市场：限价单，市价单，条件订单（到价买入，到价卖出，反弹买入，回落卖出），网格交易。</li></ul><p><strong>Q5.模拟交易的撮合规则</strong></p><p>参考买卖摆盘，即当委托买入价大于摆盘卖一价、委托卖出价低于摆盘买一价，即可撮合成交，可尝试修改订单为更优的价格以提高成交概率。</p><blockquote><p>注：当前模拟交易系统不提供清结算服务，若发生公司行动会导致盈亏异常。</p></blockquote>
