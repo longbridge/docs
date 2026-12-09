@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build && pagefind --site dist --output-subdir support/pagefind && bun run ../../packages/web-support/scripts/normalize-pagefind.ts",
+    "check:hreflang": "bun run ../../packages/web-support/scripts/check-hreflang.ts --region hk",
     "preview": "astro preview",
     "check": "astro check",
     "sync": "bun run ../../packages/web-support/scripts/fetch-support.ts --region hk"

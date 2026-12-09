@@ -4,6 +4,7 @@
  * 不是文章地址或接口查无 → 「文檔建設中」并 noindex;网络 / 5xx → 可重试。
  */
 import { config, supportFetch, t } from './config'
+import { demoteH1 } from '../lib/content-format'
 
 const main = document.querySelector<HTMLElement>('[data-topic-fallback]')
 
@@ -36,7 +37,7 @@ function render(data: any): void {
 
   root.querySelector('[data-fallback-title]')!.textContent = topic.title
   // CMS 富文本，与静态构建写进页面的是同一份内容
-  root.querySelector('[data-fallback-body]')!.innerHTML = topic.content
+  root.querySelector('[data-fallback-body]')!.innerHTML = demoteH1(topic.content)
 
   const raw: string = topic.seo_title || topic.title
   const title = raw.includes(t.brand) ? raw : `${raw}${t.titleSep}${t.brand}`
