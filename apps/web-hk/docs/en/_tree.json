@@ -1127,6 +1127,10 @@
     "icon": "",
     "topics": [
       {
+        "slug": "z32418",
+        "title": "LongbridgeAI Scheduled Tasks: Introduction and User Guide"
+      },
+      {
         "slug": "eovjgu",
         "title": "Time Condition Orders"
       }
