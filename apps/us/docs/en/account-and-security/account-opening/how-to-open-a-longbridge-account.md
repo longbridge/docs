@@ -2,70 +2,97 @@
 title: How to open a Longbridge account
 zendesk_article_id: 17852034260879
 zendesk_section_id: 17382922631055
-zendesk_updated_at: '2026-12-08T22:01:12Z'
-zendesk_edited_at: '2026-12-08T22:01:12Z'
+zendesk_updated_at: '2026-12-14T16:05:58Z'
+zendesk_edited_at: '2026-12-14T16:05:57Z'
 source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/17852034260879-How-to-open-a-Longbridge-account'
 promoted: false
 position: 0
 ---
-This guide explains how users can open a trading account with Longbridge in the Longbridge App. The application consists of four modules and is completed entirely on your device. Please have your identification document and Social Security Number (SSN) ready before you start.
+You can open a Longbridge trading account entirely in the Longbridge app. The application has four parts and takes just a few minutes. Before you start, have your ID document and your Social Security number (SSN) ready.
+ 
 
-## Eligibility
+## Who can open an account
 
 To open an account, you must:
 
 -   Be at least 18 years old
--   Reside in the U.S.
--   Be a U.S. citizen, permanent resident, or holder of an eligible visa.
--   Hold a valid US ID document
--   Have a valid Social Security Number (SSN)
+-   Live in the U.S.
+-   Be a U.S. citizen, a permanent resident or the holder of an eligible visa
+-   Have a valid U.S. ID document
+-   Have a valid Social Security number
 
-Go to the Longbridge App, tap **Open trading account** and tap **Get started**
+## Start your application
 
-## Getting Started
+1.  Log in to the Longbridge app.
+2.  Tap **Open trading account.**
+3.  Tap **Get started.**
 
-**Step 1.** Enter your **contact details** (mobile number and email). Your login mobile number and email are used by default. It is suggested you use the same email address and mobile number that you used when creating your login information. If you change either one, verification is required.
+## Part 1: Your personal information
 
-**Step 2.** Enter your **legal full name, date of birth, SSN, citizenship, and country of birth**. The SSN is a 9-digit number. To open an account, you must be at least 18 years old. If you are not a US citizen, you must also provide your permanent resident status and visa information.
+**Step 1.** Enter your **contact details** (mobile number and email). Your login mobile number and email are filled in for you. We suggest keeping them the same. If you change either one, you’ll need to verify the new one.
 
-**Step 3.** Enter your **residential address**. The country of residence is fixed to the US, and the system will verify your address.
+**Step 2.** Enter your **legal full name**, **date of birth**, **SSN**, **citizenship** and **country of birth**. Your SSN is a 9-digit number. If you aren’t a U.S. citizen, you’ll also provide your permanent resident or visa information.
 
-**Step 4.** Enter your **marital status and employment information**. If you select _Employed_ or _Self - employed_, you must also provide your occupation, employer name, and employer address.
+**Step 3.** Enter your **residential address**. The country of residence is set to the U.S., and we’ll verify your address.
 
-## Regulatory and Employment Questions
+**Step 4.** Enter your **marital status** and **employment information**. If you select **Employed** or **Self-employed**, you’ll also provide your occupation, employer name and employer address.
+ 
 
-**Step 5.** Complete the regulatory questionnaire. Answer truthfully on questions regarding public-company affiliation, senior political figure (SPF)/politically exposed person (PEP) status, employment in securities industry, and other related affiliations. If you select _Yes_ under any question, provide the required details.
+## Part 2: Regulatory and tax questions
+
+**Step 5.** Complete the regulatory questionnaire. Answer each question truthfully. The questions ask about public-company affiliations, senior political figure (SPF) or politically exposed person (PEP) status, employment in the securities industry and other related affiliations. If you select **Yes** for any question, provide the details requested.
 
 **Step 6.** Complete the tax declaration. Confirm your name and SSN, and declare your tax status.
 
-**Step 7.** Add a trusted contact for additional account protection. This is optional. If you choose to add one, provide the contact's name and mobile number.
+**Step 7.** Add a **trusted contact** (optional). If you add one, enter their name and mobile number.
+ 
 
-## Investment Profile
+## Part 3: Your investment profile
 
-**Step 8.** You will be asked to complete an investment profile which includes your investment time horizon, liquidity needs, household income, investment objective, investment experience, annual income, liquid net worth, net worth, expected portfolio size, the percentage of your total investable assets that you plan to invest with Longbridge, risk tolerance, and your federal income tax bracket.
+**Step 8.** Complete your **investment profile**. It asks about your investment time horizon, liquidity needs, household income, investment objective, investment experience, annual income, liquid net worth, net worth, expected portfolio size, the share of your investable assets you plan to invest with Longbridge, risk tolerance and federal income tax bracket.
 
-**Step 9.** Provide your **Large Trader IDs**. First, indicate whether you have a Large Trader ID. If you select Yes, enter your ID number.
+**Step 9.** Tell us whether you have a **Large Trader ID**. If you select **Yes**, enter your ID number.
 
-Note: Large Traders are defined as trading either $2 million in shares or $20 million of fair market value in a day. This is uncommon.
+> **Note:** A large trader is someone who trades either 2 million shares or $20 million in fair market value in a single day. Most customers aren’t large traders.
 
-**Step 10.** Read and accept the margin disclosure statement to open a margin account.
+**Step 10.** Read and accept the margin disclosure statement to open a margin account. **A margin account needs at least $2,000 in equity.** If your equity falls below $2,000, your account will work as a cash account.
 
-**Note:** A margin account requires a minimum equity balance of $2,000. If your equity falls below this amount, your account will function as a cash-only account.
+**Step 11.** Choose whether to enroll in our **Fully-Paid Securities Lending (FPSL) Program.** If you enroll, you can earn income by lending fully paid securities held in your account. You’ll need to read and accept the program agreement first.
 
-**Step 11.** Choose whether to enroll in our Fully-Paid Securities Lending (FPSL) Program. If you enroll, you can earn passive income by lending fully paid securities held in your account. You must read and accept the corresponding agreement before enrollment.
+**Step 12.** Choose whether to turn on **options trading** and **cryptocurrency trading**. To turn on either one, you’ll need to read and accept its risk disclosures and agreements first.
+ 
 
-**Step 12.** Choose whether to enable options trading and cryptocurrency trading features. To enable either of these two features, you must first read and accept the corresponding risk disclosures and agreements.
+## Part 4: Review, verify and submit
 
-## Identity Verification and Completing Your Application
+**Step 13.** On the review page (“You’re almost there. Scroll down to review your account information.”), check each field under **About You** and **Your financial profile**. To change something, tap the field to go back to that page. When everything is correct, tap **Confirm**.
 
-**Step 13.** Go to the confirmation page (the page with a prompt indicating "You're almost there. Scroll down to review your account information.") and review the information under _About You_ and _Your financial profile_ sections. Review each field. To make any change, tap the field to go to the corresponding page, and tap _Confirm_ once everything is correct.
+**Step 14.** Complete **identity verification**. If we need more information, follow the prompts to upload your ID document and complete a liveness check.
 
-**Step 14.** Complete **identity verification**. If further verification is required, follow the prompts to upload your ID document and complete liveness detection.
+**Step 15.** Read and accept the **agreements**, including the customer agreement, electronic delivery agreement and risk disclosures. Then submit your application.
+ 
 
-**Step 15.** Read and accept the relevant **agreements** (including the customer agreement, electronic delivery agreement, and risk disclosures), and submit your application.
+## After you submit
 
-**Step 16.** After submission, please wait for review. You will be notified of your account opening result through in-app notifications or the email address you provided during application. You can also go to the App > Assets to check your result. If you have any questions or concerns during this process, please don't hesitate to contact us via support@longbridge.com.
+We’ll review your application. **When your account is open, we’ll send you a confirmation email stating your account has been opened.**
+ 
 
-## Disclosures
+#### Applications submitted during a maintenance window
+
+Our back-office processor has scheduled maintenance windows when new requests are put on hold:
+
+-   Monday through Friday: 7:00 p.m. to 1:00 a.m. Eastern Time
+-   Sunday: 3:00 a.m. to 7:00 a.m. Eastern Time
+
+There’s no maintenance window on Saturday.
+
+**An application submitted during a maintenance window isn’t rejected.** It’s held and then processed after the window ends, so your result may take a little longer.
+ 
+
+## Still need help?
+
+Select **Contact us** in our app or on our website to reach us by live chat, or email us at support@longbridge.com.
+
+For your security, never send your account password or verification codes to anyone, including our team. Please don’t send your Social Security number or images of your ID unless our team has asked for them.
+ 
 
 _This article is for informational purposes only and does not constitute financial advice._

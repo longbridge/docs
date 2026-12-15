@@ -2,18 +2,42 @@
 title: 'How long does it take to open an account?'
 zendesk_article_id: 17911316092431
 zendesk_section_id: 17382922631055
-zendesk_updated_at: '2026-10-08T01:54:13Z'
-zendesk_edited_at: '2026-10-08T01:54:13Z'
+zendesk_updated_at: '2026-12-14T16:16:38Z'
+zendesk_edited_at: '2026-12-14T16:16:38Z'
 source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/17911316092431-How-long-does-it-take-to-open-an-account'
 promoted: false
 position: 0
 ---
-Typically, opening an individual account takes just a few minutes.
+**Most individual accounts are opened within just a few minutes of applying.** In some cases your application may take longer. This article explains what can affect timing and how to check your status.
+ 
 
-Occasionally, we may need more information before we can open your account. For example, if you've recently moved, we may ask for a document that shows your current address, such as a recent utility bill or bank statement.
+## How you’ll know your account is open
 
-If you have any questions about opening an account, contact us at **support@longbridge.com** or **through the in-app live chat.**
+**When your account is open, we’ll send you a confirmation email stating your account has been opened.**
+ 
 
-**Disclosures**
+## What can make it take longer
+
+#### We need more information from you
+
+Sometimes we need more information before we can open your account. For example, if you’ve recently moved, we may ask for a document that shows your current address, such as a recent utility bill or bank statement. We’ll tell you exactly what we need.
+ 
+
+#### You applied during a maintenance window
+
+Our back-office processor has scheduled maintenance windows when new requests are put on hold:
+
+-   **Monday through Friday:** 7:00 p.m. to 1:00 a.m. Eastern Time
+-   **Sunday:** 3:00 a.m. to 7:00 a.m. Eastern Time
+
+There’s no maintenance window on Saturday.
+
+**An application submitted during a maintenance window isn’t rejected.** It’s held and then processed after the window ends. For example, an application submitted at 9:00 p.m. Eastern Time on a Tuesday will be processed after 1:00 a.m. Eastern Time on Wednesday.
+ 
+
+## Still need help?
+
+Select **Contact us** in our app or on our website to reach us by live chat, or email us at support@longbridge.com.
+ 
 
 _This article is for informational purposes only and does not constitute financial advice._
