@@ -1,0 +1,8 @@
+---
+title: "Introduction of Capital flow data"
+topic_id: "1063"
+category_slug: "base"
+updated_at: "1760497186"
+related: []
+---
+<h3>1. Transaction statistics</h3><p>Mark each transaction as a large, medium, or small order based on the average transaction volume over the past 20 trading days as a reference value. A single transaction greater than 10 times the reference value is marked as a large order, a transaction less than the reference value is marked as a small order, and other transactions are marked as medium orders.</p><p>Meanwhile, if the transaction is an active purchase, it is marked as an inflow of capital (up color); If the transaction is an active sale, it is marked as a capital outflow (decline color). Net inflow=fund inflow - fund outf</p><figure class="image image_resized" style="width: 51.85%"><img src="https://pub.pbkrs.com/uploads/2025/fb85473048e3af636a385cd6545c8736"/></figure><h3>2. Active capital flow trend throughout the day</h3><p>Draw a trend chart of the net inflow of active capital for the entire day based on the net inflow of capital per minute of the day.</p><figure class="image image_resized" style="width: 53.79%"><img src="https://pub.pbkrs.com/uploads/2025/398c324946d957091cd46747e6d7ad14"/></figure><h3><br/>3. History of capital flow</h3><p>Provide a historical bar chart of the net inflow of funds within 20 trading days.</p><figure class="image image_resized" style="width: 60.49%"><img src="https://pub.pbkrs.com/uploads/2025/9055d75d94a15c552669a560d2af9e68"/></figure><p><br/><span style="color: black"><strong>Disclosures</strong></span></p><p><i>Capital statistics only provide objective data statistics and do not constitute any investment recommendations.</i></p>

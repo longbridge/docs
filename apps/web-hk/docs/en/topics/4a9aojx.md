@@ -1,0 +1,8 @@
+---
+title: "Community Operation"
+topic_id: "1662"
+category_slug: "jobs-hk"
+updated_at: "1700675817"
+related: []
+---
+<h3 id="lvu05v3oh">Responsibilities:</h3><ol><li>Be responsible for the operation of investment communities in Hong Kong and Macao, formulate localized content operation strategies and development plans based on local market conditions, and expand influence;</li><li>Responsible for daily content maintenance and update, discovering high-quality UGC content and cultivating local content creators, as well as driving the effective dissemination of popular content</li><li>Planning influential hot topics, exploring hot topics for discussion and effectively dissemination</li><li>Discover and maintain core users in line with community values, and motivate them to produce high-quality UGC content with high frequency</li></ol><h3 id="myrbk44js">Requirements:</h3><ol><li>Good command of spoken Cantones and English</li><li>Degree holder or above , Finance/ Business / Journalism major will be considered as the good fit candidate</li><li>With three years or above on the Fintech companies operation working experience, Successful experience in UGG community operation</li><li>Sensitive to news and topics, familiar with the public opinion environment in Hong Kong and Macao, and have a clear understanding and judgment of hot events.</li><li>Ability to judge high quality content to the community</li><li>Enthusiasm for the Internet and the financial industry, good at finding needs, learning quickly, strong execution, conscientious and responsible</li><li>Postion Title can be adjusted according to the candidate's background and matching degree.</li></ol>

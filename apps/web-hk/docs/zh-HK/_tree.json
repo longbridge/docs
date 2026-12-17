@@ -686,6 +686,10 @@
         "icon": "",
         "topics": [
           {
+            "slug": "qy1tgj",
+            "title": "什麼是 Vertical spread 跨價期權？"
+          },
+          {
             "slug": "calendar",
             "title": "什麼是 Calendar Spread 跨期期權策略？"
           },

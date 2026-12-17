@@ -686,6 +686,10 @@
         "icon": "",
         "topics": [
           {
+            "slug": "qy1tgj",
+            "title": "什么是 Vertical spread 垂直策略？"
+          },
+          {
             "slug": "calendar",
             "title": "什么是 Calendar Spread 日历策略？"
           },
