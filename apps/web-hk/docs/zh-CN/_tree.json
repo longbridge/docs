@@ -378,7 +378,12 @@
     "title": "行情与交易",
     "desc": "涵盖交易操作规则、市场机制等交易核心问题",
     "icon": "https://assets.lbctrl.com/uploads/176fc9613de9ad7e11ff240f58dd9239.png",
-    "topics": [],
+    "topics": [
+      {
+        "slug": "8lm1hi",
+        "title": "Gamma 敞口功能使用指南"
+      }
+    ],
     "children": [
       {
         "slug": "marketoverview",
@@ -498,6 +503,10 @@
           {
             "slug": "c4los9",
             "title": "期权常见问题"
+          },
+          {
+            "slug": "rkpqef",
+            "title": "什么是美股周末交易"
           },
           {
             "slug": "us-pre-post-mkt-intro",

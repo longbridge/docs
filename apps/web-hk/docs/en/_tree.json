@@ -378,7 +378,12 @@
     "title": "Market Data and Trading",
     "desc": "Understand global markets and essential trading rules. ",
     "icon": "https://assets.lbctrl.com/uploads/176fc9613de9ad7e11ff240f58dd9239.png",
-    "topics": [],
+    "topics": [
+      {
+        "slug": "8lm1hi",
+        "title": "Gamma Exposure (GEX) Feature User Guide"
+      }
+    ],
     "children": [
       {
         "slug": "marketoverview",
@@ -498,6 +503,10 @@
           {
             "slug": "c4los9",
             "title": "Options Trading FAQs"
+          },
+          {
+            "slug": "rkpqef",
+            "title": "什么是美股周末交易"
           },
           {
             "slug": "us-pre-post-mkt-intro",
