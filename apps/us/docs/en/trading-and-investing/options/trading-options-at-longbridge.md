@@ -1,10 +1,10 @@
 ---
-title: Trading Options at Longbridge
+title: Trading options at Longbridge
 zendesk_article_id: 17216963278863
 zendesk_section_id: 15003353810063
-zendesk_updated_at: '2026-10-02T19:15:01Z'
-zendesk_edited_at: '2026-10-01T18:30:43Z'
-source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/17216963278863-Trading-Options-at-Longbridge'
+zendesk_updated_at: '2026-12-21T18:52:55Z'
+zendesk_edited_at: '2026-12-21T18:52:55Z'
+source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/17216963278863-Trading-options-at-Longbridge'
 promoted: false
 position: 2
 ---

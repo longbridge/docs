@@ -1,11 +1,11 @@
 ---
 layout: doc
 sidebar: true
-title: 'Trading & Investing'
+title: 'Trading & investing'
 zendesk_category_id: 15933223104783
 ---
 
-# Trading & Investing
+# Trading & investing
 
 ## Sections
 

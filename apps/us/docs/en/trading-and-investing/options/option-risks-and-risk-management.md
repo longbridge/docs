@@ -1,10 +1,10 @@
 ---
-title: Option Risks and Risk Management
+title: Option risks and risk management
 zendesk_article_id: 17604890353423
 zendesk_section_id: 15003353810063
-zendesk_updated_at: '2026-10-02T19:15:01Z'
-zendesk_edited_at: '2026-09-14T02:42:28Z'
-source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/17604890353423-Option-Risks-and-Risk-Management'
+zendesk_updated_at: '2026-12-21T19:01:56Z'
+zendesk_edited_at: '2026-12-21T19:01:56Z'
+source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/17604890353423-Option-risks-and-risk-management'
 promoted: false
 position: 0
 ---

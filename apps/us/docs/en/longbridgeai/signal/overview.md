@@ -9,5 +9,5 @@ zendesk_section_id: 17193236722831
 
 ## Articles
 
-- [What is a Signal？](/longbridgeai/signal/what-is-a-signal)
+- [What is a signal？](/longbridgeai/signal/what-is-a-signal)
 - [Catalyst Introduction](/longbridgeai/signal/catalyst-introduction)

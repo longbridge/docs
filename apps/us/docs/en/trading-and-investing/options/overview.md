@@ -9,14 +9,14 @@ zendesk_section_id: 15003353810063
 
 ## Articles
 
-- [Option Risks and Risk Management](/trading-and-investing/options/option-risks-and-risk-management)
+- [Option risks and risk management](/trading-and-investing/options/option-risks-and-risk-management)
 - [Options Overview](/trading-and-investing/options/options-overview)
-- [Trading Options at Longbridge](/trading-and-investing/options/trading-options-at-longbridge)
+- [Trading options at Longbridge](/trading-and-investing/options/trading-options-at-longbridge)
 - [Options FAQ](/trading-and-investing/options/options-faq)
 - [Options Chain](/trading-and-investing/options/options-chain)
 - [Options Strategies](/trading-and-investing/options/options-strategies)
 - [Options Order Types and Buying Power](/trading-and-investing/options/options-order-types-and-buying-power)
 - [Options Expiration, Exercise, and Assignment](/trading-and-investing/options/options-expiration-exercise-and-assignment)
-- [Options Trading Levels](/trading-and-investing/options/options-trading-levels)
-- [Guide to Index Options](/trading-and-investing/options/guide-to-index-options)
-- [Guide to the Option Price Calculator](/trading-and-investing/options/guide-to-the-option-price-calculator)
+- [Options trading levels](/trading-and-investing/options/options-trading-levels)
+- [What are index options?](/trading-and-investing/options/what-are-index-options)
+- [How do I use the option price calculator?](/trading-and-investing/options/how-do-i-use-the-option-price-calculator)

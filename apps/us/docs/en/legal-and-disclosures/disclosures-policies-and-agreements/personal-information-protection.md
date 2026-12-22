@@ -1,10 +1,10 @@
 ---
-title: Personal Information Protection
+title: Personal information protection
 zendesk_article_id: 15947834201359
 zendesk_section_id: 17920135773199
-zendesk_updated_at: '2026-10-08T16:32:16Z'
-zendesk_edited_at: '2026-04-29T05:31:28Z'
-source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/15947834201359-Personal-Information-Protection'
+zendesk_updated_at: '2026-12-21T19:02:49Z'
+zendesk_edited_at: '2026-12-21T19:02:49Z'
+source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/15947834201359-Personal-information-protection'
 promoted: false
 position: 0
 ---

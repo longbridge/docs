@@ -1,10 +1,10 @@
 ---
-title: 'Who can open an account and what Information Do I need to Provide?'
+title: 'Who can open an account and what Information do I need to provide?'
 zendesk_article_id: 15945456855567
 zendesk_section_id: 17382922631055
-zendesk_updated_at: '2026-11-11T06:57:28Z'
-zendesk_edited_at: '2026-11-11T06:57:28Z'
-source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/15945456855567-Who-can-open-an-account-and-what-Information-Do-I-need-to-Provide'
+zendesk_updated_at: '2026-12-21T18:49:24Z'
+zendesk_edited_at: '2026-12-21T18:49:24Z'
+source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/15945456855567-Who-can-open-an-account-and-what-Information-do-I-need-to-provide'
 promoted: false
 position: 0
 ---

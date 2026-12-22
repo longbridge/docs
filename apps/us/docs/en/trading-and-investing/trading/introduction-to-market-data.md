@@ -1,10 +1,10 @@
 ---
-title: Introduction to Market Data
+title: Introduction to market data
 zendesk_article_id: 16402298384399
 zendesk_section_id: 15933265134991
-zendesk_updated_at: '2026-10-06T17:57:52Z'
-zendesk_edited_at: '2026-10-06T17:57:52Z'
-source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/16402298384399-Introduction-to-Market-Data'
+zendesk_updated_at: '2026-12-21T18:58:36Z'
+zendesk_edited_at: '2026-12-21T18:58:36Z'
+source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/16402298384399-Introduction-to-market-data'
 promoted: false
 position: 19
 ---

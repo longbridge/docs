@@ -1,11 +1,11 @@
 ---
 layout: doc
 sidebar: true
-title: Longbridge Community
+title: Longbridge community
 zendesk_category_id: 14864532786575
 ---
 
-# Longbridge Community
+# Longbridge community
 
 ## Sections
 

@@ -1,10 +1,10 @@
 ---
-title: Understanding Your Portfolio Performance Metrics
+title: Understanding your portfolio performance metrics
 zendesk_article_id: 17163717058063
 zendesk_section_id: 15933265134991
-zendesk_updated_at: '2026-10-06T18:29:56Z'
-zendesk_edited_at: '2026-10-06T18:29:56Z'
-source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/17163717058063-Understanding-Your-Portfolio-Performance-Metrics'
+zendesk_updated_at: '2026-12-21T18:50:00Z'
+zendesk_edited_at: '2026-12-21T18:50:00Z'
+source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/17163717058063-Understanding-your-portfolio-performance-metrics'
 promoted: true
 position: 13
 ---

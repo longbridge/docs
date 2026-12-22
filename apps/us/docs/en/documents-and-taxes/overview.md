@@ -1,11 +1,11 @@
 ---
 layout: doc
 sidebar: true
-title: 'Documents & Taxes'
+title: 'Documents & taxes'
 zendesk_category_id: 15003349549967
 ---
 
-# Documents & Taxes
+# Documents & taxes
 
 ## Sections
 

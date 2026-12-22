@@ -9,8 +9,8 @@ zendesk_section_id: 15933265672975
 
 ## Articles
 
-- [Introduction to Margin](/trading-and-investing/margin/introduction-to-margin)
-- [Margin Trading](/trading-and-investing/margin/margin-trading)
-- [Margin Requirements and Buying Power](/trading-and-investing/margin/margin-requirements-and-buying-power)
-- [Enable or Disable Margin Trading](/trading-and-investing/margin/enable-or-disable-margin-trading)
+- [Margin glossary](/trading-and-investing/margin/margin-glossary)
+- [Margin trading basics](/trading-and-investing/margin/margin-trading-basics)
+- [Margin requirements and buying power](/trading-and-investing/margin/margin-requirements-and-buying-power)
+- [How do I enable or disable margin trading?](/trading-and-investing/margin/how-do-i-enable-or-disable-margin-trading)
 - [Instant Buying Power](/trading-and-investing/margin/instant-buying-power)

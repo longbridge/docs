@@ -1,10 +1,10 @@
 ---
-title: Options Trading Levels
+title: Options trading levels
 zendesk_article_id: 17175462170639
 zendesk_section_id: 15003353810063
-zendesk_updated_at: '2026-10-02T19:15:01Z'
-zendesk_edited_at: '2026-09-08T07:52:06Z'
-source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/17175462170639-Options-Trading-Levels'
+zendesk_updated_at: '2026-12-21T19:03:51Z'
+zendesk_edited_at: '2026-12-21T19:03:50Z'
+source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/17175462170639-Options-trading-levels'
 promoted: true
 position: 8
 ---

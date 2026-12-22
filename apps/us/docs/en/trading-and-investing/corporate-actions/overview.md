@@ -9,7 +9,7 @@ zendesk_section_id: 17635807026575
 
 ## Articles
 
-- [Cash Dividend](/trading-and-investing/corporate-actions/cash-dividend)
-- [Stock Dividend](/trading-and-investing/corporate-actions/stock-dividend)
-- [Stock Splits and Reverse Splits](/trading-and-investing/corporate-actions/stock-splits-and-reverse-splits)
-- [Rights Issue](/trading-and-investing/corporate-actions/rights-issue)
+- [What are cash dividends?](/trading-and-investing/corporate-actions/what-are-cash-dividends)
+- [What are stock dividends?](/trading-and-investing/corporate-actions/what-are-stock-dividends)
+- [What are stock splits and reverse splits?](/trading-and-investing/corporate-actions/what-are-stock-splits-and-reverse-splits)
+- [What is a rights issue?](/trading-and-investing/corporate-actions/what-is-a-rights-issue)

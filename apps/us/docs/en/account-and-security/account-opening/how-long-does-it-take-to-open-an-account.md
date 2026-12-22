@@ -2,8 +2,8 @@
 title: 'How long does it take to open an account?'
 zendesk_article_id: 17911316092431
 zendesk_section_id: 17382922631055
-zendesk_updated_at: '2026-12-14T16:16:38Z'
-zendesk_edited_at: '2026-12-14T16:16:38Z'
+zendesk_updated_at: '2026-12-21T18:38:49Z'
+zendesk_edited_at: '2026-12-21T18:38:49Z'
 source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/17911316092431-How-long-does-it-take-to-open-an-account'
 promoted: false
 position: 0

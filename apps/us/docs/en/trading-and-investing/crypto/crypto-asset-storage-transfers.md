@@ -1,10 +1,10 @@
 ---
-title: 'Crypto Asset Storage & Transfers'
+title: 'Crypto asset storage & transfers'
 zendesk_article_id: 15330342024975
 zendesk_section_id: 15003348738319
-zendesk_updated_at: '2026-10-02T16:57:49Z'
-zendesk_edited_at: '2026-10-01T18:31:18Z'
-source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/15330342024975-Crypto-Asset-Storage-Transfers'
+zendesk_updated_at: '2026-12-21T19:07:47Z'
+zendesk_edited_at: '2026-12-21T19:07:47Z'
+source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/15330342024975-Crypto-asset-storage-transfers'
 promoted: false
 position: 4
 ---
@@ -47,7 +47,7 @@ Currently, Bakkt does not support any coin transfers for residents of New York.
 
 Bakkt does not charge a fee to transfer your crypto in.  
 
-However, on transfer-out, network fees will apply as industry standard.  Network fees are payments to network validators to process and confirm your transaction. Fees fluctuate based on the current blockchain activity and transaction complexity. In addition, Bakkt also charges a KYT (Know Your Transaction) fee of $0.51. Finally, if the transfer is equal to or exceeding $3,000, a Travel Rule fee of $1.9 also applies.  All such fees are incorporated into the network fees and are deducted from the amount of coin being transferred.
+However, on transfer-out, network fees will apply as industry standard.  Network fees are payments to network validators to process and confirm your transaction. Fees fluctuate based on the current blockchain activity and transaction complexity. In addition, Bakkt also charges a KYT (Know Your Transaction) fee of $0.51. Finally, if the transfer is equal to or exceeding $3,000, a Travel Rule fee of $1.90 also applies.  All such fees are incorporated into the network fees and are deducted from the amount of coin being transferred.
 
 ## How long does it take for a coin transfer to complete?
 
