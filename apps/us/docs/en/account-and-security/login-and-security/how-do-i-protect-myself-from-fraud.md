@@ -1,10 +1,10 @@
 ---
-title: 'Anti-Fraud Statements & FAQs'
+title: 'How do I protect myself from fraud?'
 zendesk_article_id: 15948063118351
 zendesk_section_id: 16511552522383
-zendesk_updated_at: '2026-10-01T17:00:46Z'
-zendesk_edited_at: '2026-04-29T05:31:27Z'
-source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/15948063118351-Anti-Fraud-Statements-FAQs'
+zendesk_updated_at: '2026-12-29T19:22:19Z'
+zendesk_edited_at: '2026-12-29T19:22:18Z'
+source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/15948063118351-How-do-I-protect-myself-from-fraud'
 promoted: false
 position: 0
 ---

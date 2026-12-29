@@ -1,10 +1,10 @@
 ---
-title: Crypto Tax Reporting
+title: 'How are my crypto trades reported for taxes?'
 zendesk_article_id: 15330314073615
 zendesk_section_id: 15003348738319
-zendesk_updated_at: '2026-10-02T16:57:49Z'
-zendesk_edited_at: '2026-09-08T08:37:42Z'
-source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/15330314073615-Crypto-Tax-Reporting'
+zendesk_updated_at: '2026-12-29T19:16:55Z'
+zendesk_edited_at: '2026-12-29T19:16:55Z'
+source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/15330314073615-How-are-my-crypto-trades-reported-for-taxes'
 promoted: false
 position: 7
 ---

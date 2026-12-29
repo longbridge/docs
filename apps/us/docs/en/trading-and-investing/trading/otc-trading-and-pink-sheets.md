@@ -1,10 +1,10 @@
 ---
-title: OTC Trading and Pink Sheets
+title: OTC trading and pink sheets
 zendesk_article_id: 17350000553103
 zendesk_section_id: 15933265134991
-zendesk_updated_at: '2026-10-06T17:51:44Z'
-zendesk_edited_at: '2026-08-28T09:37:19Z'
-source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/17350000553103-OTC-Trading-and-Pink-Sheets'
+zendesk_updated_at: '2026-12-29T19:09:20Z'
+zendesk_edited_at: '2026-12-29T19:09:19Z'
+source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/17350000553103-OTC-trading-and-pink-sheets'
 promoted: false
 position: 14
 ---

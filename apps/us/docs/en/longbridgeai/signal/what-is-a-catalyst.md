@@ -1,10 +1,10 @@
 ---
-title: Catalyst Introduction
+title: 'What is a Catalyst?'
 zendesk_article_id: 17877921347855
 zendesk_section_id: 17193236722831
-zendesk_updated_at: '2026-10-06T19:28:18Z'
-zendesk_edited_at: '2026-10-05T19:12:22Z'
-source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/17877921347855-Catalyst-Introduction'
+zendesk_updated_at: '2026-12-29T19:18:27Z'
+zendesk_edited_at: '2026-12-29T19:18:27Z'
+source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/17877921347855-What-is-a-Catalyst'
 promoted: false
 position: 1
 ---

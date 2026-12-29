@@ -1,10 +1,10 @@
 ---
-title: Trading Fees
+title: 'What are the trading fees?'
 zendesk_article_id: 17546085527055
 zendesk_section_id: 15933265134991
-zendesk_updated_at: '2026-10-06T17:51:44Z'
-zendesk_edited_at: '2026-09-09T03:35:32Z'
-source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/17546085527055-Trading-Fees'
+zendesk_updated_at: '2026-12-29T19:08:17Z'
+zendesk_edited_at: '2026-12-29T19:08:16Z'
+source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/17546085527055-What-are-the-trading-fees'
 promoted: false
 position: 2
 ---

@@ -1,10 +1,10 @@
 ---
-title: Options Order Types and Buying Power
+title: Options order types and buying power
 zendesk_article_id: 17545998948111
 zendesk_section_id: 15003353810063
-zendesk_updated_at: '2026-10-02T19:15:01Z'
-zendesk_edited_at: '2026-09-09T03:30:03Z'
-source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/17545998948111-Options-Order-Types-and-Buying-Power'
+zendesk_updated_at: '2026-12-29T19:06:54Z'
+zendesk_edited_at: '2026-12-29T19:06:54Z'
+source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/17545998948111-Options-order-types-and-buying-power'
 promoted: false
 position: 6
 ---

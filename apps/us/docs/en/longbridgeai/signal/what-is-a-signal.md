@@ -1,10 +1,10 @@
 ---
-title: What is a signal？
+title: 'What is a Signal?'
 zendesk_article_id: 17194090857103
 zendesk_section_id: 17193236722831
-zendesk_updated_at: '2026-12-21T18:54:36Z'
-zendesk_edited_at: '2026-12-21T18:54:36Z'
-source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/17194090857103-What-is-a-signal'
+zendesk_updated_at: '2026-12-29T19:19:51Z'
+zendesk_edited_at: '2026-12-29T19:19:51Z'
+source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/17194090857103-What-is-a-Signal'
 promoted: true
 position: 0
 ---

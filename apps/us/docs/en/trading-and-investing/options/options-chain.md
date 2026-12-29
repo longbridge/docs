@@ -1,10 +1,10 @@
 ---
-title: Options Chain
+title: Options chain
 zendesk_article_id: 15956581878031
 zendesk_section_id: 15003353810063
-zendesk_updated_at: '2026-10-02T19:15:01Z'
-zendesk_edited_at: '2026-10-01T16:43:50Z'
-source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/15956581878031-Options-Chain'
+zendesk_updated_at: '2026-12-29T19:04:44Z'
+zendesk_edited_at: '2026-12-29T19:04:44Z'
+source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/15956581878031-Options-chain'
 promoted: false
 position: 4
 ---

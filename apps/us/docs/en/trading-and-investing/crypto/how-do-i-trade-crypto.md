@@ -1,10 +1,10 @@
 ---
-title: Trading crypto on Longbridge
+title: 'How do I trade crypto?'
 zendesk_article_id: 17618730193295
 zendesk_section_id: 15003348738319
-zendesk_updated_at: '2026-12-21T18:56:30Z'
-zendesk_edited_at: '2026-12-21T18:56:30Z'
-source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/17618730193295-Trading-crypto-on-Longbridge'
+zendesk_updated_at: '2026-12-29T19:13:09Z'
+zendesk_edited_at: '2026-12-29T19:13:09Z'
+source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/17618730193295-How-do-I-trade-crypto'
 promoted: false
 position: 0
 ---

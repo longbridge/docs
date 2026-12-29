@@ -9,5 +9,5 @@ zendesk_section_id: 17893318725519
 
 ## Articles
 
-- [Monthly Statements](/documents-and-taxes/statements-and-confirms/monthly-statements)
-- [Trade Confirmations](/documents-and-taxes/statements-and-confirms/trade-confirmations)
+- [How do I view my monthly statements?](/documents-and-taxes/statements-and-confirms/how-do-i-view-my-monthly-statements)
+- [How do I view my trade confirmations?](/documents-and-taxes/statements-and-confirms/how-do-i-view-my-trade-confirmations)

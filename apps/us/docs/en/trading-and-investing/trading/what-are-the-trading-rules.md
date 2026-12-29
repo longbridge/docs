@@ -1,10 +1,10 @@
 ---
-title: Trading Rules
+title: 'What are the trading rules?'
 zendesk_article_id: 15957205996943
 zendesk_section_id: 15933265134991
-zendesk_updated_at: '2026-10-06T17:51:44Z'
-zendesk_edited_at: '2026-10-03T06:10:56Z'
-source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/15957205996943-Trading-Rules'
+zendesk_updated_at: '2026-12-29T19:08:56Z'
+zendesk_edited_at: '2026-12-29T19:08:56Z'
+source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/15957205996943-What-are-the-trading-rules'
 promoted: false
 position: 1
 ---

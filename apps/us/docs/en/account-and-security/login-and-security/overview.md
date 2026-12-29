@@ -19,4 +19,4 @@ Why didn’t I receive my SMS verification code?
 - [How can I identify and avoid scams?](/account-and-security/login-and-security/how-can-i-identify-and-avoid-scams)
 - [Why didn’t I receive my verification code?](/account-and-security/login-and-security/why-didn-t-i-receive-my-verification-code)
 - [What is multi-factor authentication (MFA)?](/account-and-security/login-and-security/what-is-multi-factor-authentication-mfa)
-- [Anti-Fraud Statements & FAQs](/account-and-security/login-and-security/anti-fraud-statements-faqs)
+- [How do I protect myself from fraud?](/account-and-security/login-and-security/how-do-i-protect-myself-from-fraud)

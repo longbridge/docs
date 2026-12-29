@@ -1,10 +1,10 @@
 ---
-title: 'Refund Request - Apple'
+title: 'How do I request a refund for a purchase made on an Apple device?'
 zendesk_article_id: 17905112054287
 zendesk_section_id: 17128788024079
-zendesk_updated_at: '2026-10-07T14:23:23Z'
-zendesk_edited_at: '2026-10-07T13:50:05Z'
-source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/17905112054287-Refund-Request-Apple'
+zendesk_updated_at: '2026-12-29T19:20:47Z'
+zendesk_edited_at: '2026-12-29T19:20:47Z'
+source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/17905112054287-How-do-I-request-a-refund-for-a-purchase-made-on-an-Apple-device'
 promoted: false
 position: 2
 ---

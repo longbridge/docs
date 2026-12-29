@@ -1,10 +1,10 @@
 ---
-title: Monthly Statements
+title: 'How do I view my monthly statements?'
 zendesk_article_id: 17850770429711
 zendesk_section_id: 17893318725519
-zendesk_updated_at: '2026-10-06T19:29:50Z'
-zendesk_edited_at: '2026-10-06T19:29:50Z'
-source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/17850770429711-Monthly-Statements'
+zendesk_updated_at: '2026-12-29T19:11:22Z'
+zendesk_edited_at: '2026-12-29T19:11:22Z'
+source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/17850770429711-How-do-I-view-my-monthly-statements'
 promoted: false
 position: 0
 ---

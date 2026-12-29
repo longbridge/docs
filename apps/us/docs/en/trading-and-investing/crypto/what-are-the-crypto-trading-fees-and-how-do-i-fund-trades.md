@@ -1,10 +1,10 @@
 ---
-title: 'Crypto Trading Fees & Fund Management'
+title: 'What are the crypto trading fees, and how do I fund trades?'
 zendesk_article_id: 15330268876687
 zendesk_section_id: 15003348738319
-zendesk_updated_at: '2026-10-02T16:57:49Z'
-zendesk_edited_at: '2026-10-01T21:08:43Z'
-source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/15330268876687-Crypto-Trading-Fees-Fund-Management'
+zendesk_updated_at: '2026-12-29T19:50:31Z'
+zendesk_edited_at: '2026-12-29T19:50:31Z'
+source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/15330268876687-What-are-the-crypto-trading-fees-and-how-do-I-fund-trades'
 promoted: true
 position: 6
 labels:

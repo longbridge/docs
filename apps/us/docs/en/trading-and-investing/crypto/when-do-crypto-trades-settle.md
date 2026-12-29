@@ -1,10 +1,10 @@
 ---
-title: 'Crypto Trade Settlement & Special Trading Restrictions'
+title: 'When do crypto trades settle?'
 zendesk_article_id: 15330340547343
 zendesk_section_id: 15003348738319
-zendesk_updated_at: '2026-10-02T16:57:49Z'
-zendesk_edited_at: '2026-10-01T21:17:12Z'
-source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/15330340547343-Crypto-Trade-Settlement-Special-Trading-Restrictions'
+zendesk_updated_at: '2026-12-29T19:17:31Z'
+zendesk_edited_at: '2026-12-29T19:17:31Z'
+source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/15330340547343-When-do-crypto-trades-settle'
 promoted: false
 position: 3
 ---

@@ -1,10 +1,10 @@
 ---
-title: Trade Stocks/ETFs on Longbridge
+title: 'How do I trade stocks and ETFs?'
 zendesk_article_id: 17892757352079
 zendesk_section_id: 15933265134991
-zendesk_updated_at: '2026-10-12T20:16:05Z'
-zendesk_edited_at: '2026-10-12T20:16:05Z'
-source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/17892757352079-Trade-Stocks-ETFs-on-Longbridge'
+zendesk_updated_at: '2026-12-29T19:07:49Z'
+zendesk_edited_at: '2026-12-29T19:07:49Z'
+source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/17892757352079-How-do-I-trade-stocks-and-ETFs'
 promoted: false
 position: 0
 ---

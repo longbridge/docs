@@ -10,6 +10,6 @@ zendesk_section_id: 17128788024079
 ## Articles
 
 - [How do I cancel my AI subscription in the app?](/longbridgeai/ai-subscription-plan/how-do-i-cancel-my-ai-subscription-in-the-app)
-- [Understanding Longbridge AI subscription plans](/longbridgeai/ai-subscription-plan/understanding-longbridge-ai-subscription-plans)
-- [Refund Request - Stripe](/longbridgeai/ai-subscription-plan/refund-request-stripe)
-- [Refund Request - Apple](/longbridgeai/ai-subscription-plan/refund-request-apple)
+- [Longbridge AI subscription plans](/longbridgeai/ai-subscription-plan/longbridge-ai-subscription-plans)
+- [How do I request a refund for a purchase made on an Android device?](/longbridgeai/ai-subscription-plan/how-do-i-request-a-refund-for-a-purchase-made-on-an-android-device)
+- [How do I request a refund for a purchase made on an Apple device?](/longbridgeai/ai-subscription-plan/how-do-i-request-a-refund-for-a-purchase-made-on-an-apple-device)

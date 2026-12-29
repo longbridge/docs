@@ -1,10 +1,10 @@
 ---
-title: 'Crypto asset storage & transfers'
+title: 'How are my crypto assets stored and transferred?'
 zendesk_article_id: 15330342024975
 zendesk_section_id: 15003348738319
-zendesk_updated_at: '2026-12-21T19:07:47Z'
-zendesk_edited_at: '2026-12-21T19:07:47Z'
-source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/15330342024975-Crypto-asset-storage-transfers'
+zendesk_updated_at: '2026-12-29T19:13:36Z'
+zendesk_edited_at: '2026-12-29T19:13:36Z'
+source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/15330342024975-How-are-my-crypto-assets-stored-and-transferred'
 promoted: false
 position: 4
 ---

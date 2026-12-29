@@ -1,10 +1,10 @@
 ---
-title: Options Strategies
+title: Options strategies
 zendesk_article_id: 15956433191439
 zendesk_section_id: 15003353810063
-zendesk_updated_at: '2026-10-02T19:15:01Z'
-zendesk_edited_at: '2026-04-29T06:22:53Z'
-source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/15956433191439-Options-Strategies'
+zendesk_updated_at: '2026-12-29T19:06:20Z'
+zendesk_edited_at: '2026-12-29T19:06:20Z'
+source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/15956433191439-Options-strategies'
 promoted: false
 position: 5
 ---

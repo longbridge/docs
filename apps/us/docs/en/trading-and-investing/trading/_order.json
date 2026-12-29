@@ -1,9 +1,9 @@
 [
-  "trade-stocks-etfs-on-longbridge",
-  "trading-rules",
-  "trading-fees",
+  "how-do-i-trade-stocks-and-etfs",
+  "what-are-the-trading-rules",
+  "what-are-the-trading-fees",
   "order-types",
-  "profit-loss",
+  "how-is-my-profit-and-loss-calculated",
   "instant-buying-power",
   "understanding-buying-power-and-margin-calls",
   "fractional-shares",
@@ -16,6 +16,6 @@
   "otc-trading-and-pink-sheets",
   "important-information-on-penny-stocks",
   "long-term-orders",
-  "pre-market-and-post-market-quotes",
+  "pre-market-and-after-hours-quotes",
   "introduction-to-market-data"
 ]

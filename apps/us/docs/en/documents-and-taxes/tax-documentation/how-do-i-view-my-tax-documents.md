@@ -1,10 +1,10 @@
 ---
-title: Tax Documents
+title: 'How do I view my tax documents?'
 zendesk_article_id: 17445724650639
 zendesk_section_id: 15003351858319
-zendesk_updated_at: '2026-09-09T02:20:34Z'
-zendesk_edited_at: '2026-09-02T09:37:20Z'
-source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/17445724650639-Tax-Documents'
+zendesk_updated_at: '2026-12-29T19:12:40Z'
+zendesk_edited_at: '2026-12-29T19:12:40Z'
+source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/17445724650639-How-do-I-view-my-tax-documents'
 promoted: true
 position: 0
 ---

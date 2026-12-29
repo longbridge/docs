@@ -1,10 +1,10 @@
 ---
-title: Understanding Longbridge AI subscription plans
+title: Longbridge AI subscription plans
 zendesk_article_id: 17128848104207
 zendesk_section_id: 17128788024079
-zendesk_updated_at: '2026-11-12T02:39:35Z'
-zendesk_edited_at: '2026-11-12T02:39:35Z'
-source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/17128848104207-Understanding-Longbridge-AI-subscription-plans'
+zendesk_updated_at: '2026-12-29T19:17:54Z'
+zendesk_edited_at: '2026-12-29T19:17:53Z'
+source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/17128848104207-Longbridge-AI-subscription-plans'
 promoted: true
 position: 0
 ---

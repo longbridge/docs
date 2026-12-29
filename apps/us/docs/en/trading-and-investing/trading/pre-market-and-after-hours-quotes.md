@@ -1,10 +1,10 @@
 ---
-title: 'Pre-Market and Post-Market quotes'
+title: 'Pre-market and after-hours quotes'
 zendesk_article_id: 15951862381967
 zendesk_section_id: 15933265134991
-zendesk_updated_at: '2026-12-21T19:09:28Z'
-zendesk_edited_at: '2026-12-21T19:09:28Z'
-source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/15951862381967-Pre-Market-and-Post-Market-quotes'
+zendesk_updated_at: '2026-12-29T19:10:35Z'
+zendesk_edited_at: '2026-12-29T19:10:32Z'
+source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/15951862381967-Pre-market-and-after-hours-quotes'
 promoted: false
 position: 18
 ---

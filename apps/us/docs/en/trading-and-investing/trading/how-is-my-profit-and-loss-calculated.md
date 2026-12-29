@@ -1,10 +1,10 @@
 ---
-title: Profit/Loss
+title: 'How is my profit and loss calculated?'
 zendesk_article_id: 15955820189583
 zendesk_section_id: 15933265134991
-zendesk_updated_at: '2026-10-06T17:51:44Z'
-zendesk_edited_at: '2026-10-01T16:43:50Z'
-source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/15955820189583-Profit-Loss'
+zendesk_updated_at: '2026-12-29T19:09:52Z'
+zendesk_edited_at: '2026-12-29T19:09:52Z'
+source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/15955820189583-How-is-my-profit-and-loss-calculated'
 promoted: false
 position: 4
 ---

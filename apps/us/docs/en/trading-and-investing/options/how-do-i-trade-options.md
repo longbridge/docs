@@ -1,10 +1,10 @@
 ---
-title: Trading options at Longbridge
+title: 'How do I trade options?'
 zendesk_article_id: 17216963278863
 zendesk_section_id: 15003353810063
-zendesk_updated_at: '2026-12-21T18:52:55Z'
-zendesk_edited_at: '2026-12-21T18:52:55Z'
-source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/17216963278863-Trading-options-at-Longbridge'
+zendesk_updated_at: '2026-12-29T19:04:05Z'
+zendesk_edited_at: '2026-12-29T19:04:04Z'
+source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/17216963278863-How-do-I-trade-options'
 promoted: false
 position: 2
 ---

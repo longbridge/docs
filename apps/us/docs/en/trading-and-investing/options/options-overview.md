@@ -1,10 +1,10 @@
 ---
-title: Options Overview
+title: Options overview
 zendesk_article_id: 15956184842895
 zendesk_section_id: 15003353810063
-zendesk_updated_at: '2026-10-02T19:15:01Z'
-zendesk_edited_at: '2026-10-02T19:14:31Z'
-source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/15956184842895-Options-Overview'
+zendesk_updated_at: '2026-12-29T19:03:28Z'
+zendesk_edited_at: '2026-12-29T19:03:27Z'
+source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/15956184842895-Options-overview'
 promoted: false
 position: 1
 ---
