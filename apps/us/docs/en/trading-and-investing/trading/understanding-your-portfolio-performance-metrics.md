@@ -2,8 +2,8 @@
 title: Understanding your portfolio performance metrics
 zendesk_article_id: 17163717058063
 zendesk_section_id: 15933265134991
-zendesk_updated_at: '2026-12-21T18:50:00Z'
-zendesk_edited_at: '2026-12-21T18:50:00Z'
+zendesk_updated_at: '2026-12-30T17:50:51Z'
+zendesk_edited_at: '2026-12-30T17:50:51Z'
 source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/17163717058063-Understanding-your-portfolio-performance-metrics'
 promoted: true
 position: 13
@@ -12,7 +12,7 @@ Longbridge provides multiple ways to measure your portfolio's performance. This 
 
 ## Cost basis — First In, First Out (FIFO)
 
-All cost basis calculations follow the **First In, First Out (FIFO)** method. Under FIFO, the shares purchased earliest are treated as the first shares sold.
+By default, cost basis calculations follow the **First In, First Out (FIFO)** method. Under FIFO, the shares purchased earliest are treated as the first shares sold.
 
 For example, suppose you build a position in XYZ through three separate purchases and later sell 150 shares.
 
@@ -20,9 +20,29 @@ For example, suppose you build a position in XYZ through three separate purchase
 
 Under FIFO, all 100 shares from Lot 1 are sold first, and the remaining 50 shares are taken from Lot 2. The cost basis for this sale is (100 × $10.00) + (50 × $14.00) = $**1,700.00**. The remaining 50 shares from Lot 2 and all shares in Lot 3 stay in the portfolio at their original purchase prices.
 
+## Can I use a different cost basis method?
+
+Longbridge uses First In, First Out (FIFO) by default, and you can't change this in the app. You can ask us to use one of these methods for an individual sale instead:
+
+-   **Last In, First Out (LIFO):** the shares you bought most recently are treated as sold first.
+-   **Highest In, First Out (HIFO):** the shares you paid the most for are treated as sold first.
+
+Contact Customer Support **by 3:00 p.m. ET on the day the sale settles**, which is one business day after the trade date for stocks, ETFs and options. Requests received after this time may not be processed. Include:
+
+-   The last 4 digits of your account number
+-   The symbol (for options, include the expiration date, strike price, and whether it's a call or put)
+-   The trade date and number of shares or contracts sold
+-   The method you'd like to use (LIFO or HIFO)
+
+Each request covers one sale, so you'll need to contact us again for future sales. We'll send your request to our clearing firm for review, and requests aren't guaranteed. We usually hear back in 2 to 3 business days.
+
+The app doesn't show which method was used for a sale. Your Form 1099-B does, and its figures may differ from the profit and loss shown in the app.
+
+Longbridge doesn't provide tax advice. Please consult a tax professional about which method is right for you.
+
 ## Daily P&L cutoff time
 
-Each day is defined by a cutoff of **20:00 ET**. At that time, Longbridge captures a snapshot of your positions and net asset value to calculate the day's profit and loss (P&L). Asset changes processed after the cutoff are included in the following day's calculations.
+Each day is defined by a cutoff of **8:00 p.m. ET**. At that time, Longbridge captures a snapshot of your positions and net asset value to calculate the day's profit and loss (P&L). Asset changes processed after the cutoff are included in the following day's calculations.
 
 ## Total P&L
 

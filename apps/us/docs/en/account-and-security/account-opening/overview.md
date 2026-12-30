@@ -13,6 +13,6 @@ zendesk_section_id: 17382922631055
 - [Where can I find my account number?](/account-and-security/account-opening/where-can-i-find-my-account-number)
 - [How long does it take to open an account?](/account-and-security/account-opening/how-long-does-it-take-to-open-an-account)
 - [How do I open a Longbridge account?](/account-and-security/account-opening/how-do-i-open-a-longbridge-account)
-- [Who can open an account and what Information do I need to provide?](/account-and-security/account-opening/who-can-open-an-account-and-what-information-do-i-need-to-provide)
+- [Who can open an account, and what information do I need?](/account-and-security/account-opening/who-can-open-an-account-and-what-information-do-i-need)
 - [Why do I need to provide my personal information?](/account-and-security/account-opening/why-do-i-need-to-provide-my-personal-information)
-- [My account application was rejected, what are the next steps?](/account-and-security/account-opening/my-account-application-was-rejected-what-are-the-next-steps)
+- [My account application was rejected. What should I do next?](/account-and-security/account-opening/my-account-application-was-rejected-what-should-i-do-next)
