@@ -1,10 +1,10 @@
 ---
-title: Instant Buying Power
+title: 'What is Instant Buying Power?'
 zendesk_article_id: 17877868710415
 zendesk_section_id: 15933265134991
-zendesk_updated_at: '2026-10-06T17:51:44Z'
-zendesk_edited_at: '2026-10-06T02:28:21Z'
-source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/17877868710415-Instant-Buying-Power'
+zendesk_updated_at: '2026-12-29T20:03:25Z'
+zendesk_edited_at: '2026-12-29T20:03:25Z'
+source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/17877868710415-What-is-Instant-Buying-Power'
 promoted: false
 position: 5
 ---
@@ -91,7 +91,7 @@ Your Overnight and Intraday Buying Power already included Instant Buying Power f
 
 **Can I use Instant Buying Power to trade options or crypto?**
 
-No. Instant Buying Power is for stocks only. After your deposit posts, you can use the cash for options. After 5 business days pass, you can use the cash crypto.
+No. Instant Buying Power is for stocks only. After your deposit posts, you can use the cash for options. After 5 business days pass, you can use the cash for crypto.
 
 **Can I withdraw Instant Buying Power?**
 

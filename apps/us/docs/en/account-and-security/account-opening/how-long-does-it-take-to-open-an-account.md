@@ -2,13 +2,13 @@
 title: 'How long does it take to open an account?'
 zendesk_article_id: 17911316092431
 zendesk_section_id: 17382922631055
-zendesk_updated_at: '2026-12-21T18:38:49Z'
-zendesk_edited_at: '2026-12-21T18:38:49Z'
+zendesk_updated_at: '2026-12-29T20:07:11Z'
+zendesk_edited_at: '2026-12-29T20:07:11Z'
 source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/17911316092431-How-long-does-it-take-to-open-an-account'
 promoted: false
 position: 0
 ---
-**Most individual accounts are opened within just a few minutes of applying.** In some cases your application may take longer. This article explains what can affect timing and how to check your status.
+**Most individual accounts are opened within just a few minutes of applying.** In some cases your application may take longer. This article explains how you'll know when your account is open and what can make it take longer.
  
 
 ## How you’ll know your account is open
@@ -18,12 +18,12 @@ position: 0
 
 ## What can make it take longer
 
-#### We need more information from you
+### We need more information from you
 
 Sometimes we need more information before we can open your account. For example, if you’ve recently moved, we may ask for a document that shows your current address, such as a recent utility bill or bank statement. We’ll tell you exactly what we need.
  
 
-#### You applied during a maintenance window
+### You applied during a maintenance window
 
 Our back-office processor has scheduled maintenance windows when new requests are put on hold:
 

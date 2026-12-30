@@ -1,10 +1,10 @@
 ---
-title: Order Execution
+title: 'Why didn''t my order execute?'
 zendesk_article_id: 17545036426895
 zendesk_section_id: 15933265134991
-zendesk_updated_at: '2026-11-16T04:38:43Z'
-zendesk_edited_at: '2026-11-16T04:38:43Z'
-source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/17545036426895-Order-Execution'
+zendesk_updated_at: '2026-12-29T20:05:40Z'
+zendesk_edited_at: '2026-12-29T20:05:40Z'
+source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/17545036426895-Why-didn-t-my-order-execute'
 promoted: false
 position: 12
 ---
@@ -84,6 +84,6 @@ Under **SEC Regulation NMS** and **FINRA Rule 5310**, broker-dealers are require
 
 -   **Order routing:** Orders may be routed to multiple exchanges or market makers to achieve optimal results.
 
--   **Extended hours:** During pre-market and after-hours sessions, Regulation NMS does not apply, meaning price protection rules may not extenxd across venues.
+-   **Extended hours:** During pre-market and after-hours sessions, Regulation NMS does not apply, meaning price protection rules may not extend across venues.
 
-To learn more about our execution quality, please visit this link : [_Order Routing and Payment for Order Flow Information_](https://assets.lbkrs.com/uploads/17601ae3-a467-4bca-bb4a-404c7c71d707/Payment-for-Order-Flow-final-.pdf)
+To learn more about our execution quality, please visit this link: [_Order Routing and Payment for Order Flow Information_](https://assets.lbkrs.com/uploads/17601ae3-a467-4bca-bb4a-404c7c71d707/Payment-for-Order-Flow-final-.pdf)
