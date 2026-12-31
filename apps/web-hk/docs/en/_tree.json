@@ -923,7 +923,12 @@
     "title": "Campaigns",
     "desc": "Check out the latest campaigns and your exclusive perks.",
     "icon": "https://assets.lbctrl.com/uploads/faa9b734af93b794bd06e56c3014380f.png",
-    "topics": [],
+    "topics": [
+      {
+        "slug": "aj0pln",
+        "title": "Longbridge AI Subscription Reward (January 2027) – Terms and Conditions"
+      }
+    ],
     "children": [
       {
         "slug": "ongoingcampaigns",

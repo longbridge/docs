@@ -923,7 +923,12 @@
     "title": "活動介紹",
     "desc": "最新市場活動、福利優惠及用戶專屬權益說明",
     "icon": "https://assets.lbctrl.com/uploads/faa9b734af93b794bd06e56c3014380f.png",
-    "topics": [],
+    "topics": [
+      {
+        "slug": "aj0pln",
+        "title": "2027 年 1 月 Longbridge AI 用戶訂閱有禮 活動細則"
+      }
+    ],
     "children": [
       {
         "slug": "ongoingcampaigns",
