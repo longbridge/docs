@@ -1,11 +1,11 @@
 ---
 layout: doc
 sidebar: true
-title: 'Promotions & referrals'
+title: 'Promotions & Referrals'
 zendesk_category_id: 15003360384015
 ---
 
-# Promotions & referrals
+# Promotions & Referrals
 
 ## Sections
 

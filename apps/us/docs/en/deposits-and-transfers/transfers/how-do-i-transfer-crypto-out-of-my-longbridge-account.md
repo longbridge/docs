@@ -1,12 +1,12 @@
 ---
-title: 'How do I transfer crypto assets out of my Longbridge account?'
+title: 'How do I transfer crypto out of my Longbridge account?'
 zendesk_article_id: 16703966079759
 zendesk_section_id: 15933132108303
-zendesk_updated_at: '2026-12-21T18:46:33Z'
-zendesk_edited_at: '2026-12-21T18:46:32Z'
-source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/16703966079759-How-do-I-transfer-crypto-assets-out-of-my-Longbridge-account'
+zendesk_updated_at: '2026-12-31T17:18:35Z'
+zendesk_edited_at: '2026-12-31T17:18:35Z'
+source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/16703966079759-How-do-I-transfer-crypto-out-of-my-Longbridge-account'
 promoted: true
-position: 2
+position: 3
 ---
 Transfer supported tokens from your Longbridge account to an external wallet by following the steps below.
 

@@ -1,11 +1,11 @@
 ---
 layout: doc
 sidebar: true
-title: 'Legal & disclosures'
+title: 'Legal & Disclosures'
 zendesk_category_id: 18017217567375
 ---
 
-# Legal & disclosures
+# Legal & Disclosures
 
 ## Sections
 

@@ -2,7 +2,7 @@
 title: 'How do I transfer assets out of my Longbridge account?'
 zendesk_article_id: 16303545965327
 zendesk_section_id: 15933132108303
-zendesk_updated_at: '2026-12-21T18:39:24Z'
+zendesk_updated_at: '2026-12-31T17:17:40Z'
 zendesk_edited_at: '2026-12-21T18:39:24Z'
 source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/16303545965327-How-do-I-transfer-assets-out-of-my-Longbridge-account'
 promoted: true

@@ -1,8 +1,8 @@
 ---
 title: 'How do I link and remove a bank account?'
 zendesk_article_id: 17850908499215
-zendesk_section_id: 15003308456591
-zendesk_updated_at: '2026-12-21T18:44:58Z'
+zendesk_section_id: 18961087307023
+zendesk_updated_at: '2026-12-31T17:14:57Z'
 zendesk_edited_at: '2026-12-21T18:44:58Z'
 source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/17850908499215-How-do-I-link-and-remove-a-bank-account'
 promoted: false

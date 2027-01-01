@@ -1,10 +1,10 @@
 ---
-title: 'How do I transfer assets into my Longbridge account?'
+title: 'How do I transfer assets to my Longbridge account?'
 zendesk_article_id: 16303157218575
 zendesk_section_id: 15933132108303
-zendesk_updated_at: '2026-12-21T18:46:54Z'
-zendesk_edited_at: '2026-12-21T18:46:54Z'
-source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/16303157218575-How-do-I-transfer-assets-into-my-Longbridge-account'
+zendesk_updated_at: '2026-12-31T17:17:40Z'
+zendesk_edited_at: '2026-12-31T17:15:54Z'
+source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/16303157218575-How-do-I-transfer-assets-to-my-Longbridge-account'
 promoted: false
 position: 0
 ---

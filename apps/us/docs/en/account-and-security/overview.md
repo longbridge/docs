@@ -1,11 +1,11 @@
 ---
 layout: doc
 sidebar: true
-title: 'Account & security'
+title: 'Account & Security'
 zendesk_category_id: 15933192020623
 ---
 
-# Account & security
+# Account & Security
 
 ## Sections
 

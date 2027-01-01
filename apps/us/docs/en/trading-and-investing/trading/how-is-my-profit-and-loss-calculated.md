@@ -2,8 +2,8 @@
 title: 'How is my profit and loss calculated?'
 zendesk_article_id: 15955820189583
 zendesk_section_id: 15933265134991
-zendesk_updated_at: '2026-12-29T19:09:52Z'
-zendesk_edited_at: '2026-12-29T19:09:52Z'
+zendesk_updated_at: '2026-12-31T14:52:29Z'
+zendesk_edited_at: '2026-12-31T14:52:29Z'
 source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/15955820189583-How-is-my-profit-and-loss-calculated'
 promoted: false
 position: 4
@@ -40,6 +40,8 @@ Open P&L (unrealized P&L) represents the profit or loss you would have if you cl
 
 **Formula:** (Current Market Price − Average Cost) × Quantity Held
 
+Average Cost is the average purchase price of the shares or contracts you still hold. When you sell part of a position, the ones you bought first are removed first.
+
 Open P&L is an estimate only. Final realized profit or loss depends on the actual execution price, which may differ in fast-moving or illiquid markets.
 
 **Options Note:** Open P&L for options is typically calculated using the mid-price between bid and ask: (Bid + Ask) ÷ 2
@@ -74,7 +76,11 @@ Realized P&L reflects gains or losses from completed transactions:
 
 ## **How is Cost Basis calculated?**
 
-Cost basis is the average purchase price of your position, adjusted for fees and certain corporate actions.
+Cost basis is the total amount you paid for your position, adjusted for fees and certain corporate actions. Your average cost is your cost basis divided by the number of shares you hold. By default, Longbridge uses the **First In, First Out (FIFO)** method, which treats the shares you bought first as the first ones sold.
 
--   If you sell part of a position, the cost basis is averaged across remaining shares.
--   For options, cost basis is averaged across contracts with the same strike and expiration.
+-   If you sell part of a position, the shares you bought first are treated as sold first. The remaining shares keep their original purchase prices.
+-   For options, FIFO applies to identical contracts, meaning the same underlying symbol, type (call or put), strike price, and expiration date.
+
+**Example:** You buy 100 shares at $10.00, then 100 at $14.00, then 100 at $18.00, and later sell 150 shares. The first 100 shares and 50 of the second 100 are sold. You still hold 50 shares at $14.00 and 100 shares at $18.00. Your cost basis is $2,500.00, and your average cost is $16.67 per share.
+
+You can ask us to use a different method for an individual sale. See [Understanding your portfolio performance metrics](/articles/17163717058063).
