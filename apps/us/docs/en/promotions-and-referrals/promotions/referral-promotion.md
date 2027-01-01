@@ -2,8 +2,8 @@
 title: Referral Promotion
 zendesk_article_id: 17101658656271
 zendesk_section_id: 17098398860303
-zendesk_updated_at: '2026-11-16T05:03:44Z'
-zendesk_edited_at: '2026-11-16T05:03:44Z'
+zendesk_updated_at: '2027-01-01T07:00:50Z'
+zendesk_edited_at: '2027-01-01T07:00:50Z'
 source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/17101658656271-Referral-Promotion'
 promoted: true
 position: 0
@@ -14,7 +14,7 @@ Participation in this referral promotion ("Promotion") constitutes the participa
 
 ## **1.Promotion Period**
 
-The Promotion is valid from October 9, 2026, 12:00 AM ET – December 31, 2026, 11:59 PM ET (the "Promotion Period"). This promotion is intended to encourage new account opening and funding and does not require or incentivize trading activity. Only referrals that complete all qualifying actions within the Promotion Period will be eligible for rewards.
+The Promotion is valid from January 1, 2027, 12:00 AM ET – March 31, 2027, 11:59 PM ET (the "Promotion Period"). This promotion is intended to encourage new account opening and funding and does not require or incentivize trading activity. Only referrals that complete all qualifying actions within the Promotion Period will be eligible for rewards.
 
 ## **2\. Eligibility**
 

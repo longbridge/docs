@@ -2,8 +2,8 @@
 title: Longbridge Founding Member Program
 zendesk_article_id: 17366908038031
 zendesk_section_id: 17098398860303
-zendesk_updated_at: '2026-11-16T09:43:33Z'
-zendesk_edited_at: '2026-11-16T09:43:33Z'
+zendesk_updated_at: '2027-01-01T07:00:50Z'
+zendesk_edited_at: '2027-01-01T07:00:50Z'
 source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/17366908038031-Longbridge-Founding-Member-Program'
 promoted: false
 position: 0
@@ -16,7 +16,7 @@ This Program is intended to recognize early supporters and encourage new account
 
 # 1.Program Period
 
-This Program is valid from October 9, 2026, 12:00 AM ET through December 31, 2026, 11:59 PM ET (the "Program Period"), or until all 200 available Founding Member spots have been filled, whichever occurs first.
+This Program is valid from January 1, 2027, 12:00 AM ET through March 31, 2027, 11:59 PM ET (the "Program Period"), or until all 200 available Founding Member spots have been filled, whichever occurs first.
 
 # 2\. Eligibility
 

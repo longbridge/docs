@@ -1,10 +1,10 @@
 ---
-title: New customer deposit promotion
+title: New Customer Deposit Promotion
 zendesk_article_id: 17101738769167
 zendesk_section_id: 17098398860303
-zendesk_updated_at: '2026-11-16T09:49:50Z'
-zendesk_edited_at: '2026-11-16T09:49:50Z'
-source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/17101738769167-New-customer-deposit-promotion'
+zendesk_updated_at: '2027-01-01T07:00:50Z'
+zendesk_edited_at: '2027-01-01T07:00:50Z'
+source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/17101738769167-New-Customer-Deposit-Promotion'
 promoted: true
 position: 0
 ---
@@ -16,13 +16,13 @@ This promotion is intended to encourage new account funding and is not intended 
 
 ## **1\. Promotion Period**
 
-This promotion is valid from October 9, 2026, 12:00 AM ET – December 31, 2026, 11:59 PM ET (the “Promotion Period”).
+This promotion is valid from January 1, 2027, 12:00 AM ET – March 31, 2027, 11:59 PM ET (the “Promotion Period”).
 
 ## **2\. Eligibility**
 
 -   All approved new customers (as determined by Tax ID) who fund and settle their Longbridge account during the Promotion Period
 
--   Customers (new or existing) who have not made any deposit or asset transfer into their Longbridge brokerage account **prior to October 9, 2026**, and who fund and settle their account during the Promotion Period.
+-   Customers (new or existing) who have not made any deposit or asset transfer into their Longbridge brokerage account **prior to January 1, 2027**, and who fund and settle their account during the Promotion Period.
 
 -   Follow the steps of "How to Participate"
 
@@ -30,7 +30,7 @@ This promotion is valid from October 9, 2026, 12:00 AM ET – December 31, 2026,
 
 ### **3.1 Eligible Account**
 
-A Longbridge brokerage account opened, approved, and in good standing during the Program Period.
+A Longbridge brokerage account opened, approved, and in good standing during the Promotion Period.
 
 ### **3.2 Qualified Funding Amount**
 

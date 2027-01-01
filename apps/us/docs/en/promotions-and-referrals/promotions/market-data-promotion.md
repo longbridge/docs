@@ -2,8 +2,8 @@
 title: Market Data Promotion
 zendesk_article_id: 17099376146447
 zendesk_section_id: 17098398860303
-zendesk_updated_at: '2026-11-16T09:52:33Z'
-zendesk_edited_at: '2026-11-16T09:52:33Z'
+zendesk_updated_at: '2027-01-01T07:00:50Z'
+zendesk_edited_at: '2027-01-01T07:00:50Z'
 source_url: 'https://longbridgeus.zendesk.com/hc/en-us/articles/17099376146447-Market-Data-Promotion'
 promoted: false
 position: 0
@@ -16,7 +16,7 @@ This promotion is intended to enhance the trading experience of new and existing
 
 # 1.Promotion Period
 
-This promotion is valid from October 9, 2026, 12:00 AM ET – December 31, 2026, 11:59 PM ET (the "Promotion Period").
+This promotion is valid from January 1, 2027, 12:00 AM ET – March 31, 2027, 11:59 PM ET (the "Promotion Period").
 
 # 2\. Eligibility
 
@@ -59,6 +59,8 @@ Please note, for Tier 2, deposits must both be initiated and fully settled durin
 Eligible customers will receive complimentary access to the corresponding market data subscriptions for a period of ninety (90) calendar days ("Subscription Period"), as set forth below. Tier 1 is available to all approved brokerage account holders, with no deposit required. Tier 2 is provided upon meeting the applicable Qualified Funding Amount.
 
 **Tier 1 – Open a Longbridge brokerage account (no deposit required):**
+
+-   Real-time options data
 
 -   Consolidated U.S. Market Data (including OTC real-time)
 
